@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<!--
+ SS FITNESS CENTER AND GYM - ONE FILE WEBSITE (index.html)
+ HOW TO EDIT SAFELY: keep a copy first. Do not delete quotes " or commas , or brackets. Change only the words inside quotes.
+ QUICK SEARCH WORDS (press Ctrl+F): const CFG = phone and PINs | const DEF = plans and prices | const SES = timings |
+ const EX = exercise plan | const TR = coach | const PHOTOS = gallery photos | const HI = Hindi | <footer = address | <title> = Google title.
+ FILE ORDER: 1 CSS design at the top, 2 HTML page sections in the middle, 3 JavaScript logic at the bottom.
+-->
+<html lang="en" data-pal="sakura">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SS Fitness Center and Gym – Balawala, Sanganer, Jaipur 302029</title>
+<meta name="description" content="SS Fitness Center and Gym, Diggi Malpura Road, near Saras Dairy, Balawala, Sanganer, Jaipur 302029. Strength, cardio, ladies batch & personal diet guidance. Open Mon–Sat 5–11 AM and 5–10 PM.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthClub","name":"SS Fitness Center and Gym","telephone":"+917790831458","hasMap":"https://maps.app.goo.gl/HiqYwiun3bNHndJP6","geo":{"@type":"GeoCoordinates","latitude":26.7519811,"longitude":75.7349369},"address":{"@type":"PostalAddress","streetAddress":"Diggi Malpura Road, Near Saras Dairy","addressLocality":"Balawala, Sanganer, Jaipur","addressRegion":"Rajasthan","postalCode":"302029","addressCountry":"IN"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"05:00","closes":"11:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"17:00","closes":"22:00"}]}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap">
+<style>
+/* THEME COLOURS: --sig is the main accent, --ink the dark panels, --bg the page, --tx the text. */
+:root{--ok:#169c54;--bad:#d64545;--warn:#d98200;--wa:#25d366;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+:root[data-pal="sakura"]{--bg:#fbf7f3;--card:#ffffff;--tx:#1b1828;--mut:#625d73;--line:#e9dfd7;--ink:#171424;--sig:#ff5545;--sig2:#7f6bff;--soft:#f3ebe4;--grad:linear-gradient(135deg,#ff5545,#ff8f5e 48%,#7f6bff)}
+:root[data-pal="neon"]{--bg:#0c0b17;--card:#151428;--tx:#f2efff;--mut:#a6a0c8;--line:#292747;--ink:#070610;--sig:#ff6859;--sig2:#9b8bff;--soft:#121124;--grad:linear-gradient(135deg,#ff6859,#ff9768 48%,#9b8bff);color-scheme:dark}
+:root[data-pal="ocean"]{--bg:#f1f8f7;--card:#ffffff;--tx:#0f2a2e;--mut:#526e74;--line:#d5e7e5;--ink:#0d2529;--sig:#0f9d8a;--sig2:#4a9dff;--soft:#e3f1ef;--grad:linear-gradient(135deg,#0f9d8a,#4cc9b0 48%,#4a9dff)}
+:root[data-pal="sunset"]{--bg:#fbf5fa;--card:#ffffff;--tx:#2a1030;--mut:#735979;--line:#ecd8ea;--ink:#240d29;--sig:#c026a3;--sig2:#ff6584;--soft:#f4e6f2;--grad:linear-gradient(135deg,#c026a3,#ee5d9a 50%,#ff9a6b)}
+:root[data-pal="mint"]{--bg:#f4f8f1;--card:#ffffff;--tx:#14291c;--mut:#556c5d;--line:#dae6d5;--ink:#112318;--sig:#288a48;--sig2:#6fc462;--soft:#e6efe0;--grad:linear-gradient(135deg,#288a48,#64ba74 50%,#aedd62)}
+
+/* BASE */
+*,*:before,*:after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{margin:0;background:var(--bg);color:var(--tx);font:500 16px/1.6 Manrope,'Noto Sans Devanagari',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Bricolage Grotesque','Noto Sans Devanagari',sans-serif;font-weight:800;line-height:1.06;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4.5vw,50px);margin:10px 0 12px}
+a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--sig2);outline-offset:2px}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+section{padding:88px 0}
+.no{display:inline-flex;align-items:center;gap:6px;font:800 12px Manrope;letter-spacing:.14em;text-transform:uppercase;color:var(--sig);background:color-mix(in srgb,var(--sig) 12%,transparent);padding:5px 12px;border-radius:99px}
+.sub{color:var(--mut);max-width:60ch;margin:0 0 32px;font-size:17px}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;background:var(--grad);color:#fff;font-weight:800;padding:13px 24px;border-radius:999px;text-decoration:none;box-shadow:0 10px 24px -8px color-mix(in srgb,var(--sig) 65%,transparent);transition:transform .2s,box-shadow .2s,opacity .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 28px -8px color-mix(in srgb,var(--sig) 75%,transparent)}
+.btn:active{transform:translateY(0)}
+.btn.ghost{background:var(--card);color:var(--tx);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--tx)}
+.btn.wa{background:var(--wa);box-shadow:0 10px 24px -8px #25d36688}
+.btn.sm{padding:8px 15px;font-size:13.5px;box-shadow:none}
+.btn.red{background:var(--bad);box-shadow:none}
+
+/* TOP OFFER BAR */
+#bar{background:var(--ink);color:#fff;text-align:center;padding:9px 44px;font-weight:700;font-size:13.5px;position:relative;z-index:51}
+#bar button{position:absolute;right:12px;top:4px;background:none;border:0;color:#fff;font-size:22px;cursor:pointer;line-height:1}
+
+/* HEADER & SCROLL PROGRESS */
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;font:800 18px 'Bricolage Grotesque';text-decoration:none;flex-shrink:0}
+.mk{width:36px;height:36px;border-radius:11px;background:var(--grad);display:grid;place-items:center;color:#fff;font-size:16px;transform:rotate(-6deg);box-shadow:0 6px 14px -4px color-mix(in srgb,var(--sig) 55%,transparent)}
+.logo small{display:block;font:700 11px Manrope;color:var(--mut);letter-spacing:.02em;margin-top:1px}
+.dnav{display:flex;align-items:center;gap:6px}
+.dnav a{padding:7px 12px;border-radius:99px;font-size:14px;font-weight:700;text-decoration:none;color:var(--mut);transition:color .2s,background .2s}
+.dnav a:hover,.dnav a.act{color:var(--tx);background:color-mix(in srgb,var(--sig) 10%,transparent)}
+.hb{display:flex;gap:7px;align-items:center}
+.hb button{border:0;background:var(--card);box-shadow:inset 0 0 0 1.5px var(--line);border-radius:999px;padding:8px 13px;font-weight:800;font-size:13.5px;cursor:pointer;transition:transform .15s}
+.hb button:hover{transform:translateY(-1px)}
+#menu{background:var(--ink)!important;color:#fff;box-shadow:none}
+.prog{position:absolute;left:0;bottom:-1px;height:2.5px;width:0;background:var(--grad);transition:width .1s linear}
+
+/* MENU DRAWER */
+nav#nav{position:fixed;top:0;right:0;bottom:0;width:min(380px,88vw);background:var(--card);display:flex;flex-direction:column;gap:4px;padding:78px 24px 30px;transform:translateX(105%);transition:transform .32s cubic-bezier(.2,.8,.2,1);z-index:60;overflow:auto;box-shadow:-20px 0 60px #0004}
+nav#nav.open{transform:none}
+.nav-x{position:absolute;top:16px;right:18px;width:38px;height:38px;border-radius:50%;border:0;background:var(--soft);font-size:22px;cursor:pointer;display:grid;place-items:center}
+nav#nav a:not(.btn){font:800 22px 'Bricolage Grotesque','Noto Sans Devanagari';text-decoration:none;padding:10px 0;border-bottom:1px solid var(--line)}
+nav#nav a:not(.btn):hover{color:var(--sig)}
+nav#nav .btn{width:100%;margin-top:8px;padding:12px}
+#scrim{position:fixed;inset:0;background:#0007;opacity:0;pointer-events:none;transition:.3s;z-index:55}#scrim.on{opacity:1;pointer-events:auto}
+
+/* COLOUR PICKER */
+#swatches{position:fixed;top:calc(74px + env(safe-area-inset-top,0px));right:16px;z-index:56;background:var(--card);box-shadow:0 20px 50px #0004,0 0 0 1px var(--line);border-radius:18px;padding:12px;display:flex;gap:10px}
+#swatches[hidden]{display:none}
+#swatches button{width:34px;height:34px;border-radius:50%;border:0;cursor:pointer;box-shadow:inset 0 0 0 2px #8885;transition:transform .15s}
+#swatches button:hover{transform:scale(1.1)}
+#swatches button[aria-pressed=true]{outline:3px solid var(--tx);outline-offset:2px}
+
+/* HERO */
+.hero{position:relative;padding:42px 0 0;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.hbadges{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:18px}
+.status{display:inline-flex;gap:8px;align-items:center;background:var(--card);box-shadow:0 0 0 1.5px var(--line);padding:7px 14px;border-radius:99px;font-weight:700;font-size:13.5px}
+.loc-pill{display:inline-flex;gap:6px;align-items:center;background:color-mix(in srgb,var(--sig) 11%,transparent);color:var(--sig);padding:7px 13px;border-radius:99px;font-weight:800;font-size:13px;text-decoration:none}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--bad);flex-shrink:0}.dot.on{background:#24d172;animation:pu 1.6s infinite}@keyframes pu{50%{opacity:.35}}
+.hero h1{font-size:clamp(46px,7.2vw,88px);line-height:.95;letter-spacing:-.035em}
+.hero h1 span{display:block;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.06em}
+.hero-p{max-width:48ch;color:var(--mut);font-size:17.5px;margin:18px 0 22px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.trust-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}
+.trust-item{background:var(--card);border-radius:16px;padding:12px 14px;box-shadow:0 0 0 1px var(--line)}
+.trust-item b{display:block;font:800 17px 'Bricolage Grotesque','Noto Sans Devanagari';color:var(--tx)}
+.trust-item span{font-size:12.5px;color:var(--mut);display:block;margin-top:2px}
+
+/* HERO INTERACTIVE LIVE FLOOR CARD */
+.floor-card{background:var(--ink);color:#fff;border-radius:30px;padding:26px;position:relative;overflow:hidden;box-shadow:0 28px 60px -20px #0006}
+.floor-card:before{content:"";position:absolute;inset:-40% -20% auto auto;width:280px;height:280px;border-radius:50%;background:var(--grad);opacity:.22;filter:blur(40px);pointer-events:none}
+.fc-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:18px;position:relative}
+.fc-top h3{font-size:21px;color:#fff}
+.fc-chip{background:#ffffff18;color:#fff;padding:5px 12px;border-radius:99px;font-size:12px;font-weight:800;white-space:nowrap}
+.batch-tabs{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:18px;position:relative}
+.batch-tabs button{border:1px solid #ffffff1c;background:#ffffff0d;color:#d6d2ec;padding:10px 12px;border-radius:14px;text-align:left;cursor:pointer;transition:.2s}
+.batch-tabs button b{display:block;font-size:13.5px;color:#fff}
+.batch-tabs button span{font-size:11.5px;opacity:.8}
+.batch-tabs button[aria-pressed=true]{background:var(--grad);border-color:transparent;color:#fff;box-shadow:0 10px 20px -8px color-mix(in srgb,var(--sig) 75%,transparent)}
+.batch-tabs button[aria-pressed=true] span{opacity:.95}
+.crowd-box{background:#ffffff10;border:1px solid #ffffff16;border-radius:18px;padding:16px;position:relative}
+.crowd-head{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:14px;margin-bottom:8px}
+.meter{height:11px;background:#ffffff1f;border-radius:99px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--grad);border-radius:99px;transition:width .5s cubic-bezier(.2,.8,.2,1)}
+#crowdTxt{font-size:14px;font-weight:700;margin-top:9px;color:#fff}
+.fc-meta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.fc-stat{background:#ffffff0a;border-radius:14px;padding:11px 13px}
+.fc-stat small{display:block;color:#b8b3d6;font-size:11.5px}
+.fc-stat b{font-size:14px;color:#fff}
+.fc-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:16px;padding-top:14px;border-top:1px solid #ffffff1a;font-size:13px;color:#ccc8e6}
+
+/* TICKER */
+.ticker{background:var(--ink);color:#fff;font:800 18px 'Bricolage Grotesque','Noto Sans Devanagari';white-space:nowrap;overflow:hidden;padding:14px 0;margin-top:64px}
+.ticker div{display:inline-block;animation:tk 32s linear infinite}@keyframes tk{to{transform:translateX(-50%)}}
+
+/* CARDS & PLANS */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{position:relative;background:var(--card);border-radius:24px;padding:26px;box-shadow:0 0 0 1.5px var(--line);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px -22px #0004,0 0 0 1.5px var(--line)}
+.card h3{font-size:24px;margin-bottom:6px}
+.price{font:800 48px 'Bricolage Grotesque';letter-spacing:-.04em;line-height:1}
+.perday{display:inline-block;margin-top:8px;font-weight:800;font-size:13px;color:var(--sig);background:color-mix(in srgb,var(--sig) 11%,transparent);padding:4px 10px;border-radius:99px}
+.plan.best .perday{background:#ffffff20;color:#fff}
+.plan ul{list-style:none;padding:0;margin:18px 0 22px}.plan li{padding:6px 0 6px 28px;position:relative;color:var(--mut);font-size:14.5px}
+.plan li:before{content:"✓";position:absolute;left:0;top:8px;background:var(--sig);color:#fff;width:18px;height:18px;border-radius:50%;font-size:11px;display:grid;place-items:center}
+.plan.best{background:var(--ink);color:#fff;transform:translateY(-10px);box-shadow:0 28px 56px -20px color-mix(in srgb,var(--sig) 65%,transparent)}
+.plan.best li{color:#dad7ef}.plan.best .pm{color:#b9b5d8!important}
+.plan.best:before{content:'Best value';position:absolute;top:-12px;left:22px;background:var(--grad);color:#fff;font-weight:800;font-size:12px;padding:4px 13px;border-radius:99px}
+html[lang=hi] .plan.best:before{content:'सबसे बढ़िया वैल्यू'}
+.save{display:inline-block;margin:8px 0 0 6px;background:#169c5420;color:var(--ok);font-weight:800;font-size:12.5px;padding:4px 10px;border-radius:99px}
+.plan.best .save{background:#2fd47a28;color:#7ff5b0}
+.pm{display:block;margin-top:8px;font-weight:700;font-size:13.5px;color:var(--mut)}
+.pay-strip{margin-top:26px;background:var(--card);border:1.5px dashed var(--line);border-radius:20px;padding:16px 20px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;font-size:14px}
+.pay-badges{display:flex;flex-wrap:wrap;gap:8px}
+.pay-badges span{background:var(--soft);padding:5px 12px;border-radius:99px;font-weight:800;font-size:12.5px}
+
+/* DARK EXERCISE PLAN + WORKOUT TRACKER + REST TIMER */
+.dark{background:var(--ink);color:#fff;border-radius:40px;margin:0 14px}
+.dark .sub{color:#b9b5d8}.dark .no{color:#fff;background:#ffffff1a}
+.wo-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-bottom:20px}
+.days{display:flex;gap:8px;flex-wrap:wrap}
+.days button{border:0;background:#ffffff14;color:#fff;padding:9px 16px;border-radius:99px;cursor:pointer;font-weight:800;font-size:14px;position:relative;transition:.2s}
+.days button[aria-pressed=true]{background:var(--grad)}
+.days button.today-btn:after{content:"•";margin-left:5px;color:#2fd47a}
+.lvl-seg{display:inline-flex;background:#ffffff12;padding:4px;border-radius:99px;gap:4px}
+.lvl-seg button{border:0;background:transparent;color:#cfcbe8;padding:7px 14px;border-radius:99px;font-weight:800;font-size:13px;cursor:pointer}
+.lvl-seg button[aria-pressed=true]{background:#fff;color:var(--ink)}
+.wo-layout{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:start}
+.focus-row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.focus{font-size:25px;margin:0}
+.wo-prog{font-size:13.5px;font-weight:800;color:#c9c4e6;background:#ffffff12;padding:6px 13px;border-radius:99px}
+.ex{display:grid;grid-template-columns:30px 42px 1fr auto;gap:12px;align-items:center;padding:13px 16px;background:#ffffff0d;border:1px solid #ffffff12;border-radius:18px;margin-bottom:9px;cursor:pointer;transition:.2s}
+.ex:hover{background:#ffffff16}
+.ex.done{background:#169c5422;border-color:#2fd47a55}
+.ex.done b{text-decoration:line-through;opacity:.75}
+.ex-chk{width:24px;height:24px;border-radius:8px;border:2px solid #ffffff44;display:grid;place-items:center;font-size:13px;font-weight:800;color:#fff;transition:.15s}
+.ex.done .ex-chk{background:#24d172;border-color:#24d172;color:#0b2817}
+.ex i{font-style:normal;font-size:26px;line-height:1;text-align:center}
+.ex b{font-weight:800;display:block}
+.ex small{display:block;font-size:12px;color:#b8b3d6}
+.ex span{font:800 14px 'Bricolage Grotesque','Noto Sans Devanagari';background:#ffffff18;padding:5px 12px;border-radius:99px;white-space:nowrap}
+.timer-card{background:#ffffff0e;border:1px solid #ffffff1a;border-radius:24px;padding:22px}
+.timer-card h3{font-size:20px;margin-bottom:4px}
+.timer-card p{color:#b9b5d8;font-size:13.5px;margin:0 0 16px}
+.timer-readout{font:800 54px 'Bricolage Grotesque';letter-spacing:-.03em;text-align:center;padding:18px 10px;background:#00000033;border-radius:18px;margin-bottom:14px}
+.timer-btns{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.timer-btns button{border:0;background:#ffffff1a;color:#fff;padding:8px 14px;border-radius:99px;font-weight:800;font-size:13px;cursor:pointer}
+.timer-btns button.pri{background:var(--grad)}
+
+/* COACH */
+#trainers{grid-template-columns:minmax(260px,460px)}
+.tr .av{width:88px;height:88px;border-radius:26px;background:var(--grad);color:#fff;font:800 36px 'Bricolage Grotesque';display:grid;place-items:center;margin-bottom:16px;transform:rotate(-5deg);position:relative;overflow:hidden}
+.tr .av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tr strong{color:var(--sig);display:block;margin-bottom:8px}
+.tr-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tr-tags span{background:var(--soft);padding:4px 10px;border-radius:99px;font-size:12px;font-weight:700}
+
+/* GALLERY & LIGHTBOX */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gal figure{margin:0;border-radius:22px;overflow:hidden;aspect-ratio:4/3;background:var(--ink);position:relative;cursor:pointer}
+.gal figure:first-child{grid-row:span 2;aspect-ratio:auto;min-height:300px}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0;transition:transform .35s}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{position:absolute;left:12px;right:12px;bottom:12px;background:#0000008c;backdrop-filter:blur(6px);color:#fff;padding:7px 12px;border-radius:12px;font-size:13px;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+.gal .ph{background:var(--grad)}
+.gal .ph:after{content:attr(data-ico);position:absolute;inset:0;display:grid;place-items:center;font-size:52px;opacity:.9}
+#lightbox{width:min(760px,94vw);background:var(--ink);color:#fff}
+#lightbox img{width:100%;max-height:68vh;object-fit:contain;display:block;border-radius:14px;background:#000}
+
+/* BMI & INDIAN DIET CALCULATOR */
+.soft{background:var(--soft)}
+.calc{display:grid;grid-template-columns:1fr 1.05fr;gap:24px;align-items:stretch}
+.unit-row{display:flex;justify-content:space-between;align-items:center;margin:12px 0 6px}
+.unit-row label{margin:0}
+.unit-tog{display:inline-flex;background:var(--soft);padding:3px;border-radius:99px;gap:2px}
+.unit-tog button{border:0;background:transparent;padding:3px 10px;border-radius:99px;font-size:12px;font-weight:800;cursor:pointer}
+.unit-tog button[aria-pressed=true]{background:var(--ink);color:#fff}
+.diet-chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+.diet-chips button{border:1.5px solid var(--line);background:var(--bg);padding:9px 8px;border-radius:12px;font-weight:800;font-size:13px;cursor:pointer;transition:.15s}
+.diet-chips button[aria-pressed=true]{border-color:var(--sig);background:color-mix(in srgb,var(--sig) 12%,transparent);color:var(--sig)}
+.res{background:var(--ink);color:#fff;border-radius:26px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.res-top{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.res-box{background:#ffffff10;border-radius:18px;padding:16px}
+.res-box small{display:block;color:#c2bde0;font-size:12.5px}
+.res-box b{font:800 38px 'Bricolage Grotesque';display:block;line-height:1.1;margin:4px 0}
+.bmi-bar{height:10px;border-radius:99px;background:linear-gradient(90deg,#5aa9ff 0%,#24d172 32%,#ffb020 64%,#ff5545 100%);position:relative;margin:16px 0 6px}
+.bmi-pin{position:absolute;top:-4px;width:18px;height:18px;border-radius:50%;background:#fff;border:3px solid var(--ink);transform:translateX(-50%);transition:left .4s}
+.meal-plan{background:#ffffff0d;border:1px solid #ffffff18;border-radius:18px;padding:16px;margin-top:16px}
+.meal-plan h4{font-size:15px;margin-bottom:8px;color:#fff}
+.meal-row{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;padding:6px 0;border-bottom:1px solid #ffffff12}
+.meal-row:last-child{border-bottom:0}
+.meal-row span{color:#b9b5d8;font-weight:700;white-space:nowrap}
+
+/* JOIN FORM WITH GOAL CHIPS */
+.joinwrap{display:grid;grid-template-columns:.92fr 1.08fr;gap:40px;align-items:start}
+label{display:block;font-weight:800;font-size:13px;margin:12px 0 6px}
+input,select,textarea{width:100%;padding:12px 14px;border:0;border-radius:13px;background:var(--bg);box-shadow:inset 0 0 0 1.5px var(--line)}
+input:focus,select:focus,textarea:focus{box-shadow:inset 0 0 0 2px var(--sig)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chip-group{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}
+.chip-group button{border:1.5px solid var(--line);background:var(--bg);padding:7px 13px;border-radius:99px;font-size:13px;font-weight:700;cursor:pointer;transition:.15s}
+.chip-group button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.join-perks{display:grid;gap:10px;margin-top:22px}
+.jp{background:var(--card);border-radius:16px;padding:13px 16px;box-shadow:0 0 0 1px var(--line);font-size:14px;display:flex;gap:10px;align-items:center}
+
+/* FAQ */
+.q{background:var(--card);border-radius:18px;padding:16px 20px;margin-bottom:10px;box-shadow:0 0 0 1.5px var(--line)}
+.q summary{cursor:pointer;font-weight:800;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.q summary::-webkit-details-marker{display:none}.q summary:after{content:"+";font-size:24px;line-height:1;color:var(--sig)}.q[open] summary:after{content:"–"}
+.q p{color:var(--mut);margin:10px 0 0;font-size:15px}
+
+/* FOOTER */
+footer{background:var(--ink);color:#c9c5e6;padding:64px 0 110px;margin-top:84px;border-radius:40px 40px 0 0;overflow:hidden}
+footer .cards{gap:28px}footer h3{color:#fff;font-size:21px;margin-bottom:10px}footer .btn{margin:4px 4px 0 0}
+.big{font:800 clamp(34px,9.5vw,136px)/1 'Bricolage Grotesque';text-transform:uppercase;color:transparent;-webkit-text-stroke:1.5px #ffffff2e;white-space:nowrap;margin-bottom:40px}
+.map{border-radius:24px;overflow:hidden;margin-bottom:38px;aspect-ratio:21/8;background:#ffffff14}.map iframe{width:100%;height:100%;border:0;display:block}
+
+/* FLOATING BUTTONS + MOBILE STICKY BAR */
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;display:flex;flex-direction:column;gap:9px}
+.fab a,.fab button{width:50px;height:50px;border-radius:50%;border:0;background:var(--wa);color:#fff;display:grid;place-items:center;font-size:22px;cursor:pointer;text-decoration:none;box-shadow:0 10px 24px -6px #0006}
+.fab button{background:var(--ink);font-size:18px}
+.mob-dock{display:none}
+#toast{position:fixed;left:50%;bottom:88px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:11px 20px;border-radius:99px;font-weight:700;font-size:14px;opacity:0;pointer-events:none;transition:.3s;z-index:70;max-width:90%;text-align:center}
+#toast.show{opacity:1;transform:translateX(-50%)}
+
+/* REVEAL ANIMATION */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .55s,transform .55s}.rv.in{opacity:1;transform:none}
+
+/* DIALOGS (Admin / Check-in / Renew) */
+dialog{border:0;border-radius:24px;padding:0;width:min(960px,94vw);max-height:90vh;background:var(--bg);color:var(--tx);box-shadow:0 30px 80px #0008}dialog::backdrop{background:#000a;backdrop-filter:blur(4px)}
+.dh{display:flex;justify-content:space-between;align-items:center;background:var(--ink);color:#fff;padding:15px 20px;position:sticky;top:0;z-index:2}.dh h3{font-size:20px}.dh button{background:none;border:0;color:#fff;font-size:28px;cursor:pointer;line-height:1}
+.db{padding:20px}
+.tabs{display:flex;gap:6px;margin-bottom:16px;flex-wrap:wrap}.tabs button{border:0;background:var(--card);box-shadow:inset 0 0 0 1.5px var(--line);padding:8px 15px;cursor:pointer;border-radius:99px;font-weight:800;font-size:13.5px}.tabs button[aria-pressed=true]{background:var(--ink);color:#fff}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-bottom:18px}.stats div{background:var(--card);box-shadow:0 0 0 1.5px var(--line);border-radius:16px;padding:14px;font-size:13px;color:var(--mut)}.stats b{font:800 26px 'Bricolage Grotesque';display:block;color:var(--tx)}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);white-space:nowrap}td .btn{margin:2px 0}
+.tag{padding:3px 10px;border-radius:99px;font-size:12px;font-weight:800;background:var(--line)}.tag.ok{background:#d6efe3;color:#0f5a36}.tag.bad{background:#fbd4d4;color:#8a1f1f}.tag.warn{background:#ffe6b0;color:#6b4300}
+.empty{color:var(--mut);padding:24px;text-align:center}
+#entry{width:min(720px,94vw)}#renew{width:min(460px,94vw)}
+.pl{display:inline-block;background:var(--card);box-shadow:inset 0 0 0 1.5px var(--line);border-radius:99px;padding:5px 13px;font-weight:700;font-size:13.5px;margin:0 6px 12px 0}
+.erow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:var(--card);box-shadow:0 0 0 1.5px var(--line);border-radius:18px;padding:13px 16px;margin-top:10px}
+.erow b{display:block;font-size:16px}.erow .pn{color:var(--mut);font-weight:700;font-size:13.5px;margin-right:8px}
+.eb{display:flex;gap:8px;flex-wrap:wrap}.rp{display:grid;gap:8px;margin:14px 0}
+
+@media(max-width:940px){
+  .dnav{display:none}
+  .hero .grid,.calc,.joinwrap,.wo-layout{grid-template-columns:1fr}
+  .plan.best{transform:none}
+  .dark{margin:0;border-radius:28px}
+  section{padding:60px 0}
+  .map{aspect-ratio:4/3}
+}
+@media(max-width:640px){
+  .trust-row{grid-template-columns:1fr}
+  .res-top{grid-template-columns:1fr}
+  .gal{grid-template-columns:1fr 1fr}.gal figure:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:16/9;min-height:0}
+  .fab{bottom:calc(74px + env(safe-area-inset-bottom,0px))}
+  .mob-dock{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:45;background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px))}
+  .mob-dock a{display:flex;align-items:center;justify-content:center;gap:6px;padding:10px 8px;border-radius:99px;font-weight:800;font-size:13.5px;text-decoration:none}
+  .mob-dock .md-call{background:var(--soft);color:var(--tx)}
+  .mob-dock .md-wa{background:var(--wa);color:#fff}
+  .mob-dock .md-join{background:var(--grad);color:#fff}
+  footer{padding-bottom:130px}
+}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.ticker div,.dot.on{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<!-- TOP OFFER BAR. -->
+<div id="bar" hidden><span id="barTxt"></span><button aria-label="Close notice" onclick="this.parentNode.hidden=true">×</button></div>
+
+<!-- HEADER -->
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="mk">SS</span><span>SS Fitness Center<small>Balawala · Sanganer</small></span></a>
+    <nav class="dnav" aria-label="Primary">
+      <a href="#classes">Exercise plan</a>
+      <a href="#tools">BMI &amp; Diet</a>
+      <a href="#plans">Plans</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#join">Free Trial</a>
+    </nav>
+    <div class="hb">
+      <button id="lang" aria-label="Language">हिं</button>
+      <button id="pal" aria-label="Colour theme">🎨</button>
+      <button id="menu" aria-label="Menu" aria-expanded="false">☰ Menu</button>
+    </div>
+  </div>
+  <div class="prog" id="prog"></div>
+</header>
+
+<div id="scrim"></div>
+<div id="swatches" hidden></div>
+
+<!-- MENU DRAWER -->
+<nav id="nav">
+  <button class="nav-x" aria-label="Close menu" onclick="closeNav()">×</button>
+  <a href="#classes">Exercise plan</a>
+  <a href="#team">Trainers</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#tools">BMI &amp; calories</a>
+  <a href="#faq">FAQ</a>
+  <a href="#plans">Plans</a>
+  <a href="#contact">Contact</a>
+  <a class="btn" href="#join">Book free trial</a>
+  <button class="btn ghost" onclick="openEntry()">Daily check-in</button>
+  <a class="btn wa" id="nWa" target="_blank" rel="noopener" href="#">WhatsApp</a>
+  <a class="btn ghost" id="nCall" href="#">Call us</a>
+  <button class="btn ghost" onclick="openAdmin()">Owner login</button>
+</nav>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap grid">
+      <div>
+        <div class="hbadges">
+          <div class="status"><span class="dot" id="dot"></span><span id="stat">Checking hours…</span></div>
+          <a class="loc-pill" href="#contact">📍 Balawala, Diggi Malpura Rd</a>
+        </div>
+        <h1>Lift <span>harder.</span></h1>
+        <p class="hero-p">Free weights, a full cardio floor and coaches who know your name. Find us on Diggi Malpura Road in Balawala, near Saras Dairy.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#join">Book a free trial day</a>
+          <a class="btn ghost" href="#plans">See pricing</a>
+          <a class="btn ghost" id="hCall" href="#">📞 Call now</a>
+        </div>
+        <div class="trust-row">
+          <div class="trust-item"><b>Zero joining fee</b><span>Pay directly at desk or UPI</span></div>
+          <div class="trust-item"><b>Ladies batch</b><span>9–11 AM with female trainer</span></div>
+          <div class="trust-item"><b>From ₹16/day</b><span>On 12-month value plan</span></div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE LIVE FLOOR & BATCH EXPLORER -->
+      <div class="floor-card" aria-label="Live batch and crowd explorer">
+        <div class="fc-top">
+          <div>
+            <h3>⚡ Live floor &amp; batches</h3>
+            <small style="color:#b9b5d8">Tap a batch to preview crowd &amp; coach availability</small>
+          </div>
+          <span class="fc-chip" id="fcChip">Live now</span>
+        </div>
+        <div class="batch-tabs" id="batchTabs">
+          <button type="button" aria-pressed="true" data-b="live"><b>Live Now</b><span>Real-time status</span></button>
+          <button type="button" aria-pressed="false" data-b="morn"><b>Morning Batch</b><span>5:00 – 9:00 AM</span></button>
+          <button type="button" aria-pressed="false" data-b="ladies"><b>Ladies Special</b><span>9:00 – 11:00 AM</span></button>
+          <button type="button" aria-pressed="false" data-b="eve"><b>Evening Batch</b><span>5:00 – 10:00 PM</span></button>
+        </div>
+        <div class="crowd-box">
+          <div class="crowd-head"><span>Estimated crowd</span><span id="crowdPct">0%</span></div>
+          <div class="meter"><i id="meter" style="width:0"></i></div>
+          <div id="crowdTxt">Checking hours…</div>
+        </div>
+        <div class="fc-meta">
+          <div class="fc-stat"><small>Best for</small><b id="fcBest">Strength &amp; Cardio</b></div>
+          <div class="fc-stat"><small>Coach on floor</small><b id="fcCoach">Satish Sharma</b></div>
+        </div>
+        <div class="fc-foot">
+          <span>Mon–Sat · Sunday closed</span>
+          <a href="#join" style="color:#fff;font-weight:800;text-decoration:none">Reserve trial →</a>
+        </div>
+      </div>
+    </div>
+    <div class="ticker"><div>Strength ✦ Cardio ✦ Zumba ✦ Yoga ✦ CrossFit ✦ Indian Diet Plans ✦ Ladies Batch 9–11 AM ✦ Zero Joining Fee ✦ Strength ✦ Cardio ✦ Zumba ✦ Yoga ✦ CrossFit ✦ Indian Diet Plans ✦ Ladies Batch 9–11 AM ✦ Zero Joining Fee ✦ </div></div>
+  </div>
+
+  <!-- 01 WEEKLY EXERCISE PLAN + LIVE CHECKLIST & REST TIMER -->
+  <section id="classes" class="dark">
+    <div class="wrap">
+      <span class="no">01</span>
+      <h2>Weekly exercise plan</h2>
+      <p class="sub">Tap any exercise to mark it done while you train, or use the built-in rest timer between sets.</p>
+      <div class="wo-bar">
+        <div class="days" id="days"></div>
+        <div class="lvl-seg" id="lvlSeg" aria-label="Workout level">
+          <button type="button" aria-pressed="true" data-l="beg">Beginner</button>
+          <button type="button" aria-pressed="false" data-l="int">Intermediate</button>
+        </div>
+      </div>
+      <div class="wo-layout">
+        <div id="clsList"></div>
+        <aside class="timer-card">
+          <h3>⏱️ Rest timer</h3>
+          <p>Stay sharp between heavy sets. Tap a preset to start.</p>
+          <div class="timer-readout" id="tRead">01:00</div>
+          <div class="timer-btns">
+            <button type="button" data-t="30">30s</button>
+            <button type="button" class="pri" data-t="60">60s</button>
+            <button type="button" data-t="90">90s</button>
+            <button type="button" data-t="0">Reset</button>
+          </div>
+          <p style="margin:16px 0 0;font-size:13px;color:#b9b5d8">Sunday is a rest day. Recover, eat well and sleep early.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 COACH -->
+  <section id="team">
+    <div class="wrap">
+      <span class="no">02</span>
+      <h2>Your coach</h2>
+      <p class="sub">Friendly, local and easy to talk to. Form correction and diet advice included.</p>
+      <div class="cards" id="trainers"></div>
+    </div>
+  </section>
+
+  <!-- 03 GALLERY -->
+  <section id="gallery">
+    <div class="wrap">
+      <span class="no">03</span>
+      <h2>Inside the gym</h2>
+      <p class="sub">A real look at our floor, equipment and classes. Tap any card to preview.</p>
+      <div class="gal" id="gal"></div>
+    </div>
+  </section>
+
+  <!-- 04 INTERACTIVE BMI & INDIAN DIET CALCULATOR -->
+  <section id="tools" class="soft">
+    <div class="wrap">
+      <span class="no">04</span>
+      <h2>BMI, calories &amp; Indian diet guide</h2>
+      <p class="sub">Enter your details in cm or ft/in and pick Veg, Egg or Non-Veg to get a practical daily plan.</p>
+      <div class="calc">
+        <div class="card">
+          <div class="row2">
+            <div><label for="cA">Age</label><input id="cA" type="number" min="12" max="85" value="25"></div>
+            <div><label for="cG">Gender</label><select id="cG"><option>Male</option><option>Female</option></select></div>
+          </div>
+          <div class="row2">
+            <div>
+              <div class="unit-row">
+                <label for="cH">Height</label>
+                <div class="unit-tog" id="hUnit">
+                  <button type="button" aria-pressed="true" data-u="cm">cm</button>
+                  <button type="button" aria-pressed="false" data-u="ft">ft/in</button>
+                </div>
+              </div>
+              <div id="hCmWrap"><input id="cH" type="number" min="100" max="230" value="170"></div>
+              <div id="hFtWrap" hidden class="row2" style="gap:8px"><input id="cFt" type="number" min="3" max="7" value="5" aria-label="Feet"><input id="cIn" type="number" min="0" max="11" value="7" aria-label="Inches"></div>
+            </div>
+            <div><label for="cW">Weight (kg)</label><input id="cW" type="number" min="25" max="200" value="70"></div>
+          </div>
+          <div class="row2">
+            <div>
+              <label for="cAct">Activity</label>
+              <select id="cAct">
+                <option value="1.2">Desk job, little exercise</option>
+                <option value="1.375" selected>Train 1–3 days a week</option>
+                <option value="1.55">Train 4–5 days a week</option>
+                <option value="1.725">Train daily</option>
+              </select>
+            </div>
+            <div>
+              <label for="cGoal">Goal</label>
+              <select id="cGoal">
+                <option value="-400">Lose fat</option>
+                <option value="0" selected>Stay fit</option>
+                <option value="350">Build muscle</option>
+              </select>
+            </div>
+          </div>
+          <label>Diet preference</label>
+          <div class="diet-chips" id="dietChips">
+            <button type="button" aria-pressed="true" data-dp="veg">🥗 Pure Veg</button>
+            <button type="button" aria-pressed="false" data-dp="egg">🥚 Eggetarian</button>
+            <button type="button" aria-pressed="false" data-dp="nonveg">🍗 Non-Veg</button>
+          </div>
+          <p style="margin:18px 0 0"><button class="btn" type="button" id="calcBtn">Calculate my plan</button></p>
+        </div>
+
+        <div class="res" aria-live="polite" id="calcOut"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 JOIN FORM -->
+  <section id="join">
+    <div class="wrap joinwrap">
+      <div>
+        <span class="no">05</span>
+        <h2>Join or book a free trial</h2>
+        <p class="sub">Pick your goal and timing. Your enquiry opens in WhatsApp so it reaches us instantly—nothing is charged online.</p>
+        <div class="join-perks">
+          <div class="jp">🎟️ <span>1 free trial day for first-time Balawala &amp; Sanganer visitors</span></div>
+          <div class="jp">💳 <span>Pay via GPay, PhonePe, Paytm, UPI or Cash at the front desk</span></div>
+          <div class="jp">📋 <span>Includes beginner workout split &amp; coach form check</span></div>
+        </div>
+      </div>
+      <form id="form" class="card" novalidate>
+        <label for="fN" style="margin-top:0">Full name</label>
+        <input id="fN" required autocomplete="name" placeholder="e.g. Rahul Sharma">
+        <div class="row2">
+          <div><label for="fP">Mobile number</label><input id="fP" inputmode="tel" required autocomplete="tel" placeholder="10 digits"></div>
+          <div><label for="fPl">Interested in</label><select id="fPl"></select></div>
+        </div>
+        <label>Your goal</label>
+        <div class="chip-group" id="goalChips">
+          <button type="button" aria-pressed="true" data-g="Free trial day">Free trial</button>
+          <button type="button" aria-pressed="false" data-g="Fat loss">Fat loss</button>
+          <button type="button" aria-pressed="false" data-g="Muscle gain">Muscle gain</button>
+          <button type="button" aria-pressed="false" data-g="Ladies batch (9–11 AM)">Ladies batch</button>
+        </div>
+        <label>Preferred timing</label>
+        <div class="chip-group" id="timeChips">
+          <button type="button" aria-pressed="true" data-tm="Morning (5–9 AM)">Morning 5–9 AM</button>
+          <button type="button" aria-pressed="false" data-tm="Ladies Batch (9–11 AM)">Ladies 9–11 AM</button>
+          <button type="button" aria-pressed="false" data-tm="Evening (5–10 PM)">Evening 5–10 PM</button>
+        </div>
+        <label for="fM">Message (optional)</label>
+        <textarea id="fM" rows="2" placeholder="Any injury, diet question or preferred day…"></textarea>
+        <p id="fErr" style="color:var(--bad);margin:8px 0;font-weight:700" role="alert"></p>
+        <button class="btn wa" type="submit" style="width:100%">Send enquiry on WhatsApp →</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- 06 FAQ -->
+  <section id="faq" class="soft">
+    <div class="wrap" style="max-width:820px">
+      <span class="no">06</span>
+      <h2>Good to know</h2>
+      <div style="margin-top:22px">
+        <details class="q" open><summary>Is there a free trial?</summary><p>Yes. One free day pass for first-time visitors. Bring a photo ID.</p></details>
+        <details class="q"><summary>Do you have separate timings for women?</summary><p>Ladies-only batch runs 9–11 am on weekdays with a female trainer.</p></details>
+        <details class="q"><summary>Can I pay via UPI or PhonePe / Google Pay?</summary><p>Yes. You can pay by UPI, PhonePe, Google Pay, Paytm or cash at the front desk. There are zero hidden joining fees.</p></details>
+        <details class="q"><summary>Can I freeze my membership?</summary><p>Quarterly and yearly members can pause for up to 15 days with notice.</p></details>
+        <details class="q"><summary>What should I bring?</summary><p>Sports shoes, a towel and a water bottle. Lockers are free to use.</p></details>
+        <details class="q"><summary>Do you offer diet guidance?</summary><p>Basic Indian meal guidance is included on our 6-month and 12-month plans, and your coach helps adjust it to veg or non-veg home food.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 PLANS -->
+  <section id="plans">
+    <div class="wrap">
+      <span class="no">07</span>
+      <h2>Membership plans</h2>
+      <p class="sub">No joining-fee tricks. Pick a plan, pay at the front desk or by UPI, and start the same day.</p>
+      <div class="cards" id="planGrid"></div>
+      <div class="pay-strip">
+        <div><b>Accepted at desk:</b> Zero hidden registration charges</div>
+        <div class="pay-badges"><span>UPI</span><span>GPay</span><span>PhonePe</span><span>Paytm</span><span>Cash</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <div class="wrap">
+    <div class="big">SS Fitness Center and Gym</div>
+    <div class="map"><iframe title="Map showing how to reach the gym" src="https://www.google.com/maps?q=26.7519811,75.7349369&z=17&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+    <div class="cards">
+      <div>
+        <h3>SS Fitness Center and Gym</h3>
+        <p>Sanganer, Diggi Malpura Road,<br>Near Saras Dairy, Balawala, Jaipur, Rajasthan – 302029</p>
+        <a class="btn sm" target="_blank" rel="noopener" href="https://maps.app.goo.gl/HiqYwiun3bNHndJP6">Get directions</a>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <div id="hrs"></div>
+      </div>
+      <div>
+        <h3>Reach us</h3>
+        <p><a id="telL" class="btn sm" href="#">Call us</a> <a id="waL" class="btn sm wa" target="_blank" rel="noopener" href="#">Chat on WhatsApp</a></p>
+        <p style="font-size:14px">© <span id="yr"></span> SS Fitness Center and Gym</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- MOBILE STICKY DOCK -->
+<div class="mob-dock" aria-label="Quick contact">
+  <a class="md-call" id="mobCall" href="#">📞 Call</a>
+  <a class="md-wa" id="mobWa" target="_blank" rel="noopener" href="#">💬 WhatsApp</a>
+  <a class="md-join" href="#join">Free Trial →</a>
+</div>
+
+<!-- FLOATING ACTION BUTTONS -->
+<div class="fab">
+  <a id="waF" target="_blank" rel="noopener" aria-label="WhatsApp" href="#">✆</a>
+  <button aria-label="Daily check-in" title="Daily check-in" onclick="openEntry()">✔</button>
+  <button aria-label="Toggle dark mode" title="Dark / Light mode" id="thm">◐</button>
+</div>
+<div id="toast" role="status"></div>
+
+<!-- DIALOGS -->
+<dialog id="lightbox"><div class="dh"><h3 id="lbCap">Photo</h3><button aria-label="Close" onclick="lightbox.close()">×</button></div><div class="db"><img id="lbImg" src="" alt=""></div></dialog>
+<dialog id="entry"><div class="dh"><h3>Daily check-in</h3><button aria-label="Close" onclick="entry.close()">×</button></div><div class="db" id="entryBody"></div></dialog>
+<dialog id="renew"><div class="dh"><h3>Plan expired</h3><button aria-label="Close" onclick="renew.close()">×</button></div><div class="db" id="renewBody"></div></dialog>
+<dialog id="admin"><div class="dh"><h3>Owner dashboard</h3><button aria-label="Close" onclick="admin.close()">×</button></div><div class="db" id="adminBody"></div></dialog>
+
+<script>
+// SETTINGS: phone (with 91 in front, no + or spaces), owner PIN, staff PIN.
+const CFG={phone:"917790831458",display:"+91 77908 31458",pin:"528391",staff:"406718",owner:true};
+let S={bill:1,day:new Date().getDay()||1,lvl:"beg",batch:"live",diet:"veg",unit:"cm",goal:"Free trial day",timing:"Morning (5–9 AM)"};
+
+// DEFAULT DATA: offer banner text and the 4 membership plans.
+const DEF={banner:"12-month plan just ₹6,000 (₹16/day) – save ₹2,400! Free trial day for first-time visitors.",plans:[
+{id:"m1",n:"Monthly",mo:1,p:700,f:["Full gym floor access","Cardio zone and free lockers","Weekly exercise plan (Mon–Sat)"]},
+{id:"m3",n:"3 Months",mo:3,p:2000,f:["Full gym floor access","Cardio zone and free lockers","Weekly exercise plan (Mon–Sat)"]},
+{id:"m6",n:"6 Months",mo:6,p:4000,f:["Full gym floor access","Cardio zone and free lockers","Weekly exercise plan (Mon–Sat)","Free diet chart"]},
+{id:"m12",n:"12 Months",mo:12,p:6000,best:1,f:["Full gym floor access","Cardio zone and free lockers","Weekly exercise plan (Mon–Sat)","Free diet chart","Free body check-up"]}],
+enq:[],members:[]};
+
+const L=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
+const W=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let D=L("cf_data",DEF);
+if(/diwali/i.test(D.banner||"")||D.banner==="Free trial day for first-time visitors. Walk in 5–11 AM or 5–10 PM, Monday to Saturday.")D.banner=DEF.banner;
+if(!D.plans||!D.plans[0]||!D.plans[0].mo)D.plans=DEF.plans;
+const save=()=>W("cf_data",D);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const inr=n=>"₹"+Math.round(n).toLocaleString("en-IN");
+function toast(m){const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),2800)}
+
+// EXERCISE PLAN DATA: day 1=Monday to 6=Saturday. [emoji, name, beginner sets, intermediate sets, tip]
+const WU=["🔥","Warm-up walk","5 min","8 min","Brisk pace & arm circles"];
+const CD=["🧘","Cool-down stretch","5 min","5 min","Deep breathing & static stretch"];
+const EX={
+1:["Chest and Triceps",[WU,["🏋️","Bench press","3 × 12","4 × 10","Control bar down to mid-chest"],["💪","Push-ups","3 × 12","4 × 20","Keep core tight"],["🏋️","Incline dumbbell press","3 × 12","4 × 12","Upper chest focus"],["🔻","Triceps pushdown","3 × 12","4 × 15","Lock elbows by your sides"],CD]],
+2:["Back and Biceps",[WU,["🧗","Lat pulldown","3 × 12","4 × 12","Pull to upper chest"],["🚣","Seated row","3 × 12","4 × 12","Squeeze shoulder blades"],["🔙","Back extension","3 × 12","3 × 15","Steady lower-back motion"],["💪","Dumbbell curl","3 × 12","4 × 12","Avoid swinging torso"],CD]],
+3:["Legs",[WU,["🦵","Squats","3 × 12","4 × 10","Heels flat, chest up"],["🦵","Leg press","3 × 12","4 × 12","Do not lock knees at top"],["🚶","Lunges","3 × 10 each leg","3 × 14 each leg","Big step forward"],["🦶","Calf raises","3 × 15","4 × 20","Pause 1s at the top"],CD]],
+4:["Shoulders and Abs",[WU,["🏋️","Shoulder press","3 × 12","4 × 10","Press straight overhead"],["🙌","Lateral raise","3 × 12","4 × 15","Slight bend in elbows"],["🧱","Plank","3 × 30 sec","3 × 60 sec","Hips level with shoulders"],["🔥","Crunches","3 × 15","4 × 25","Exhale as you lift"],CD]],
+5:["Cardio and Full Body",[WU,["🏃","Treadmill","15 min","22 min","Interval walk + jog"],["🚴","Cycling","10 min","15 min","Moderate-high resistance"],["⚡","Burpees","3 × 10","4 × 15","Step back if needed"],["🪢","Skipping","3 min","5 min","Light bounce on toes"],CD]],
+6:["Core and Stretch",[WU,["⛰️","Mountain climbers","3 × 20","4 × 30","Keep hands under shoulders"],["🦵","Leg raises","3 × 12","4 × 15","Lower legs slowly"],["🧱","Plank","3 × 30 sec","3 × 60 sec","Brace abs firmly"],["🤸","Full body stretching","10 min","12 min","Focus on hips & hamstrings"]]]};
+
+const TR=[["Satish Sharma","Fitness and diet coach","Guides every member on exercises, form and Indian home-food diet plans. Ask for help any time you train.","images/coach.jpg"]];
+const DN=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+const SES=[[5,11],[17,22]];
+const fmt=h=>{const a=h>=12?"pm":"am",k=h%12||12;return k+" "+a};
+
+// LIVE STATUS & INTERACTIVE BATCH EXPLORER
+const BATCH_INFO={
+  morn:{pct:68,txt:"Energetic crowd. Squat racks & treadmills move fast.",best:"Strength & Fat Loss",coach:"Satish Sharma",chip:"Morning · 5–9 AM"},
+  ladies:{pct:40,txt:"Comfortable, uncrowded ladies-only hours.",best:"Yoga, Zumba & Toning",coach:"Female Trainer",chip:"Ladies · 9–11 AM"},
+  eve:{pct:82,txt:"Peak evening energy. Great vibe, share benches nicely.",best:"Hypertrophy & Cardio",coach:"Satish Sharma",chip:"Evening · 5–10 PM"}
+};
+function status(){
+  const n=new Date(),x=n.getHours()+n.getMinutes()/60,d=n.getDay(),cur=d!=0&&SES.find(z=>x>=z[0]&&x<z[1]);
+  let m;
+  if(cur)m="Open now · closes "+fmt(cur[1]);
+  else{const nx=d!=0&&SES.find(z=>x<z[0]);m=nx?"Closed · opens "+fmt(nx[0]):"Closed · opens "+(d==0||d==6?"Monday":"tomorrow")+" 5 am"}
+  $("dot").className="dot"+(cur?" on":"");
+  $("stat").textContent=m;
+
+  if(S.batch==="live"){
+    let lv=0,tx=d==0?"Closed on Sundays":"Closed right now",best="Strength & Cardio",coach="Satish Sharma";
+    if(cur){
+      lv=.35;
+      [[5,7,.58],[7,9,.78],[9,11,.38],[17,18.5,.55],[18.5,21,.9],[21,22,.35]].forEach(r=>{if(x>=r[0]&&x<r[1])lv=r[2]});
+      tx=lv>.75?"Busy. Expect a short wait on benches.":lv>.4?"Moderate. Good time to train.":"Quiet. Plenty of space.";
+      if(x>=9&&x<11){best="Ladies Batch";coach="Female Trainer"}
+    }
+    const pct=Math.round(lv*100);
+    $("meter").style.width=pct+"%";$("crowdPct").textContent=pct+"%";
+    $("crowdTxt").textContent=tx;$("fcBest").textContent=best;$("fcCoach").textContent=coach;
+    $("fcChip").textContent=cur?"Open now":"Closed now";
+  }else{
+    const b=BATCH_INFO[S.batch];
+    $("meter").style.width=b.pct+"%";$("crowdPct").textContent=b.pct+"%";
+    $("crowdTxt").textContent=b.txt;$("fcBest").textContent=b.best;$("fcCoach").textContent=b.coach;
+    $("fcChip").textContent=b.chip;
+  }
+}
+$("batchTabs").onclick=e=>{
+  const b=e.target.closest("button");if(!b)return;
+  S.batch=b.dataset.b;
+  $("batchTabs").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+  status();
+};
+
+// PLANS WITH PER-DAY COST
+function renderPlans(){
+  const base=D.plans[0].p;
+  $("planGrid").innerHTML=D.plans.map(p=>{
+    const sv=base*p.mo-p.p,pm=Math.round(p.p/p.mo),pd=Math.round(p.p/(p.mo*30));
+    return `<article class="card plan${p.best?" best":""}">
+      <h3>${esc(p.n)}</h3>
+      <div class="price">${inr(p.p)}</div>
+      <small class="pm">${p.mo>1?"Just "+inr(pm)+" a month":"Pay month by month"}</small>
+      <div><span class="perday">Just ₹${pd}/day</span>${sv>0?`<span class="save">You save ${inr(sv)}</span>`:""}</div>
+      <ul>${p.f.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>
+      <a class="btn" href="#join" data-pl="${esc(p.n)}">Choose ${esc(p.n)}</a>
+    </article>`;
+  }).join("");
+  $("fPl").innerHTML=D.plans.map(p=>`<option>${esc(p.n)}</option>`).join("")+"<option>Free trial day</option><option>Personal training</option>";
+}
+$("planGrid").onclick=e=>{const a=e.target.closest("[data-pl]");if(a){$("fPl").value=a.dataset.pl;toast("Selected "+a.dataset.pl+" plan")}};
+
+// EXERCISE PLAN WITH INTERACTIVE CHECKLIST + LEVEL + REST TIMER
+const iso=d=>{const z=new Date(d.getTime()-d.getTimezoneOffset()*6e4);return z.toISOString().slice(0,10)};
+let woDone=L("cf_wo_"+iso(new Date()),{});
+function renderClasses(){
+  const today=(new Date().getDay()||7);
+  $("days").innerHTML=[1,2,3,4,5,6].map(d=>`<button type="button" class="${today==d?"today-btn":""}" aria-pressed="${S.day==d}" data-d="${d}">${DN[d]}</button>`).join("");
+  const e=EX[S.day]||EX[1],list=e[1];
+  const doneCount=list.filter((_,i)=>woDone[S.day+"_"+i]).length;
+  $("clsList").innerHTML=`<div class="focus-row"><h3 class="focus">${esc(e[0])}</h3><span class="wo-prog">${doneCount}/${list.length} done</span></div>`+
+    list.map((x,i)=>{
+      const k=S.day+"_"+i,isDone=!!woDone[k],sets=S.lvl==="beg"?x[2]:x[3];
+      return `<div class="ex${isDone?" done":""}" role="button" tabindex="0" data-ex="${k}">
+        <span class="ex-chk">${isDone?"✓":""}</span>
+        <i aria-hidden="true">${x[0]}</i>
+        <div><b>${esc(x[1])}</b><small>${esc(x[4])}</small></div>
+        <span>${esc(sets)}</span>
+      </div>`;
+    }).join("");
+}
+$("days").onclick=e=>{const b=e.target.closest("button");if(b){S.day=+b.dataset.d;renderClasses()}};
+$("lvlSeg").onclick=e=>{const b=e.target.closest("button");if(b){S.lvl=b.dataset.l;$("lvlSeg").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));renderClasses()}};
+$("clsList").onclick=e=>{const row=e.target.closest("[data-ex]");if(!row)return;const k=row.dataset.ex;woDone[k]=!woDone[k];W("cf_wo_"+iso(new Date()),woDone);renderClasses()};
+$("clsList").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){const row=e.target.closest("[data-ex]");if(row){e.preventDefault();row.click()}}};
+
+// REST TIMER
+let tSec=60,tInt=null;
+function paintTimer(){const m=String(Math.floor(tSec/60)).padStart(2,"0"),s=String(tSec%60).padStart(2,"0");$("tRead").textContent=m+":"+s}
+function beep(){try{const c=new (window.AudioContext||window.webkitAudioContext)(),o=c.createOscillator(),g=c.createGain();o.connect(g);g.connect(c.destination);o.frequency.value=880;g.gain.value=.08;o.start();setTimeout(()=>{o.stop();c.close()},180)}catch(e){}}
+document.querySelector(".timer-btns").onclick=e=>{
+  const b=e.target.closest("button");if(!b)return;
+  const sec=+b.dataset.t;clearInterval(tInt);
+  if(sec===0){tSec=60;paintTimer();return}
+  tSec=sec;paintTimer();
+  tInt=setInterval(()=>{tSec--;paintTimer();if(tSec<=0){clearInterval(tInt);beep();toast("Rest over! Next set 💪")}},1000);
+};
+
+// COACH
+$("trainers").innerHTML=TR.map(t=>`<article class="card tr"><div class="av"><span>${t[0][0]}</span><img src="${t[3]||"images/coach.jpg"}" alt="${t[0]}" onerror="this.remove()"></div><h3>${t[0]}</h3><strong>${t[1]}</strong><p style="color:var(--mut);margin:0">${t[2]}</p><div class="tr-tags"><span>Strength &amp; Form</span><span>Indian Diet Plans</span><span>Beginner Friendly</span></div></article>`).join("");
+
+// BMI + INDIAN DIET CALCULATOR
+const MEALS={
+  veg:{
+    "-400":[["Breakfast","Poha / Besan chilla + 1 cup curd"],["Lunch","2 multigrain roti + Dal + Sabzi + Salad"],["Evening","Roasted chana + Black coffee/green tea"],["Dinner","100g Paneer bhurji / Soya chunks + Soup"]],
+    "0":[["Breakfast","2 Paneer paratha / Oats + Milk + Almonds"],["Lunch","2 Roti + Brown rice + Rajma/Dal + Curd"],["Evening","Sprouts chaat + 1 Banana"],["Dinner","100g Paneer / Tofu + Sabzi + 1 Roti"]],
+    "350":[["Breakfast","Oats + Milk + Peanut butter + 2 Bananas"],["Lunch","3 Roti + Rice + Dal + 100g Paneer + Curd"],["Evening","Soya chunks (50g) + Roasted peanuts"],["Dinner","2 Roti + Dal + 150g Paneer + Warm milk"]]
+  },
+  egg:{
+    "-400":[["Breakfast","3 Egg whites + 1 whole egg + 1 Toast"],["Lunch","2 Roti + Dal + Sabzi + Cucumber salad"],["Evening","2 Boiled egg whites + Green tea"],["Dinner","Egg bhurji (3 eggs) + Stir-fry veggies"]],
+    "0":[["Breakfast","3 Boiled eggs + Oats / Poha"],["Lunch","2 Roti + Rice + Dal + Curd + Salad"],["Evening","Sprouts + 2 Boiled eggs"],["Dinner","3 Egg omelette + 2 Roti + Sabzi"]],
+    "350":[["Breakfast","4 Whole eggs omelette + 2 Brown bread + Banana"],["Lunch","3 Roti + Rice + Dal + Curd"],["Evening","2 Boiled eggs + Peanut butter shake"],["Dinner","4 Egg curry + 2 Roti + Salad"]]
+  },
+  nonveg:{
+    "-400":[["Breakfast","3 Egg whites + Poha / Oats"],["Lunch","150g Grilled chicken + 1 Roti + Salad"],["Evening","Black coffee + Handful almonds"],["Dinner","150g Chicken / Fish + Clear veg soup"]],
+    "0":[["Breakfast","3 Eggs + 2 Toast + Fruit"],["Lunch","150g Chicken curry + 2 Roti + Curd"],["Evening","Roasted chana + 2 Boiled eggs"],["Dinner","150g Tandoori chicken + 1 Roti + Salad"]],
+    "350":[["Breakfast","4 Eggs + Oats + Milk + Banana"],["Lunch","200g Chicken breast + Rice + 2 Roti + Dal"],["Evening","Peanut butter sandwich + 2 Boiled eggs"],["Dinner","200g Chicken / Paneer + 2 Roti + Veggies"]]
+  }
+};
+$("hUnit").onclick=e=>{
+  const b=e.target.closest("button");if(!b)return;
+  S.unit=b.dataset.u;
+  $("hUnit").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+  $("hCmWrap").hidden=S.unit!=="cm";$("hFtWrap").hidden=S.unit!=="ft";
+  if(S.unit==="ft"){const tot=Math.round((+$("cH").value||170)/2.54);$("cFt").value=Math.floor(tot/12);$("cIn").value=tot%12}
+  else{$("cH").value=Math.round(((+$("cFt").value||5)*12+(+$("cIn").value||7))*2.54)}
+};
+$("dietChips").onclick=e=>{const b=e.target.closest("button");if(!b)return;S.diet=b.dataset.dp;$("dietChips").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));runCalc()};
+
+function runCalc(){
+  const a=+$("cA").value,w=+$("cW").value;
+  const h=S.unit==="cm"?+$("cH").value:Math.round(((+$("cFt").value||0)*12+(+$("cIn").value||0))*2.54);
+  if(!(a>0&&h>50&&w>15)){toast("Enter valid age, height and weight");return}
+  const bmi=w/((h/100)**2),cat=bmi<18.5?"Underweight":bmi<25?"Healthy range":bmi<30?"Overweight":"Obese range";
+  const pin=Math.max(4,Math.min(96,((bmi-14)/(36-14))*100));
+  const bmr=10*w+6.25*h-5*a+($("cG").value==="Male"?5:-161);
+  const gVal=$("cGoal").value,cal=Math.round(bmr*+$("cAct").value+ +gVal),prot=Math.round(w*(gVal==="350"?1.8:1.5));
+  const water=(w*0.035).toFixed(1);
+  const meals=MEALS[S.diet][gVal];
+  const dietLabel=S.diet==="veg"?"Pure Veg":S.diet==="egg"?"Eggetarian":"Non-Veg";
+  $("calcOut").innerHTML=`<div>
+    <div class="res-top">
+      <div class="res-box"><small>Your BMI</small><b>${bmi.toFixed(1)}</b><small>${cat}</small></div>
+      <div class="res-box"><small>Daily target</small><b>${cal}</b><small>kcal · ${prot}g protein · ${water}L water</small></div>
+    </div>
+    <div class="bmi-bar"><i class="bmi-pin" style="left:${pin}%"></i></div>
+    <div style="display:flex;justify-content:space-between;font-size:11.5px;color:#b9b5d8"><span>Under</span><span>Healthy (18.5–24.9)</span><span>Over</span><span>Obese</span></div>
+    <div class="meal-plan">
+      <h4>Sample ${dietLabel} Indian meal guide</h4>
+      ${meals.map(m=>`<div class="meal-row"><span>${m[0]}</span><div>${m[1]}</div></div>`).join("")}
+    </div>
+  </div>
+  <p style="margin:16px 0 0;display:flex;gap:10px;flex-wrap:wrap">
+    <button type="button" class="btn sm" id="useStatsBtn">Send stats to Coach Satish →</button>
+  </p>`;
+  $("useStatsBtn").onclick=()=>{
+    const gTxt=gVal==="-400"?"Fat loss":gVal==="350"?"Muscle gain":"Free trial day";
+    S.goal=gTxt;
+    $("goalChips").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.g===gTxt));
+    $("fM").value=`BMI ${bmi.toFixed(1)} (${cat}), ${cal} kcal/day, ${prot}g protein, ${dietLabel} diet.`;
+    location.hash="join";
+    toast("Stats added to the enquiry form!");
+  };
+}
+$("calcBtn").onclick=runCalc;
+
+// JOIN FORM CHIPS & WHATSAPP SUBMIT
+$("goalChips").onclick=e=>{const b=e.target.closest("button");if(!b)return;S.goal=b.dataset.g;$("goalChips").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b))};
+$("timeChips").onclick=e=>{const b=e.target.closest("button");if(!b)return;S.timing=b.dataset.tm;$("timeChips").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b))};
+
+$("form").onsubmit=e=>{
+  e.preventDefault();
+  const n=$("fN").value.trim(),p=$("fP").value.replace(/\D/g,"").slice(-10);
+  if(n.length<2){$("fErr").textContent="Please enter your name.";return}
+  if(p.length!=10){$("fErr").textContent="Enter a 10-digit mobile number.";return}
+  $("fErr").textContent="";
+  D.enq.unshift({id:Date.now(),name:n,phone:p,plan:$("fPl").value,msg:$("fM").value.trim(),date:new Date().toISOString(),st:"New"});save();
+  const en=D.enq[0];e.target.reset();
+  toast("Thanks "+n.split(" ")[0]+"! Opening WhatsApp…");
+  const txt=`New enquiry – SS Fitness Center and Gym\nName: ${en.name}\nMobile: ${en.phone}\nPlan: ${en.plan}\nGoal: ${S.goal}\nTiming: ${S.timing}`+(en.msg?`\nNote: ${en.msg}`:"");
+  window.open("https://wa.me/"+CFG.phone+"?text="+encodeURIComponent(txt),"_blank");
+};
+
+// OWNER DASHBOARD (preserved completely)
+const ld=s=>new Date(s+"T00:00:00"),fd=s=>ld(s).toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"});
+D.members.forEach((m,i)=>{if(!m.id)m.id=Date.now()+i;if(m.active===undefined)m.active=true});D.att=D.att||{};D.abs=D.abs||{};D.pay=D.pay||[];D.rem=D.rem||{};
+let role="owner",tab="today",authed=false,q="",flt="all",ad=iso(new Date()),payFor=null,pre={};
+const dleft=m=>Math.round((ld(m.end)-ld(iso(new Date())))/864e5);
+const due=()=>D.members.filter(m=>m.active&&dleft(m)>=0&&dleft(m)<=2);
+const wl=(p,t)=>"https://wa.me/91"+String(p).replace(/\D/g,"").slice(-10)+"?text="+encodeURIComponent(t);
+const cmsg=m=>{const d=dleft(m),w=d<0?"ended on "+fd(m.end):d==0?"expires today":"expires in "+d+" day"+(d>1?"s":"")+" ("+fd(m.end)+")";return `Hi ${m.name}, your ${m.plan||""} membership at SS Fitness Center and Gym ${w}. Please renew to keep training. Timings: 5–11 AM and 5–10 PM, Sunday off. – SS Fitness Center and Gym, Diggi Malpura Road, Near Saras Dairy, Balawala, Sanganer, Jaipur. Map: https://maps.app.goo.gl/HiqYwiun3bNHndJP6`};
+const omsg=()=>"SS Fitness Center and Gym – renewals due:\n"+due().map(m=>`• ${m.name} (${m.phone}) – ${m.plan}, ends ${fd(m.end)}`).join("\n");
+const st=m=>{const d=dleft(m);return !m.active?["Inactive","bad"]:d<0?["Expired","bad"]:d<=2?[d+"d left","warn"]:["Active","ok"]};
+const dl=(n,t,ty)=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:ty}));a.download=n;a.click()};
+function csv(w){const r=w=="mem"?[["Name","Phone","Plan","Expires","Active"],...D.members.map(m=>[m.name,m.phone,m.plan,m.end,m.active?"Yes":"No"])]:[["Date","Member","Plan","Months","Amount","Mode"],...D.pay.map(p=>[p.date,p.name,p.plan,p.mo,p.amt,p.mode])];dl(`ss-fitness-${w}.csv`,r.map(x=>x.map(c=>`"${String(c).replace(/"/g,'""')}"`).join(",")).join("\n"),"text/csv")}
+function pf(){const m=payFor!="new"?D.members.find(x=>x.id==payFor):null,p=D.plans;
+return `<form id="pf" class="card" style="margin-bottom:16px"><h3>${m?"Record payment – "+esc(m.name):"Add new member"}</h3>${m?"":`<div class="row2"><div><label for="pN">Full name</label><input id="pN" required value="${esc(pre.name||"")}"></div><div><label for="pP">Mobile (10 digits)</label><input id="pP" required inputmode="tel" value="${esc(pre.phone||"")}"></div></div><label for="pJd">Joining date</label><input type="date" id="pJd" value="${iso(new Date())}">`}<div><label for="pPl">Plan</label><select id="pPl">${p.map((x,i)=>`<option value="${i}">${esc(x.n)} (${inr(x.p)})</option>`).join("")}</select></div><div class="row2"><div><label for="pAm">Amount received (₹)</label><input id="pAm" type="number" value="${p[0].p}"></div><div><label for="pMd">Paid by</label><select id="pMd"><option>Cash</option><option>UPI</option><option>Card</option></select></div></div>${m?`<p style="color:var(--mut);font-size:14px">New expiry is counted from ${m.end>iso(new Date())?"the current expiry date ("+fd(m.end)+")":"today"}.</p>`:""}<p><button class="btn">Save</button> <button type="button" class="btn ghost" data-a="cancel">Cancel</button></p></form>`}
+function adm(){const B=$("adminBody"),T=iso(new Date()),dr=due(),mk=T.slice(0,7),mr=D.pay.filter(p=>p.date.startsWith(mk)).reduce((s,p)=>s+p.amt,0),live=D.members.filter(m=>m.active&&dleft(m)>=0).length;
+let h=`<div class="stats"><div><b>${(D.att[T]||[]).length}</b>Present today</div><div><b>${live}</b>Active members</div><div><b>${dr.length}</b>Renewals due (2 days)</div>${role=="owner"?`<div><b>${inr(mr)}</b>Collected this month</div>`:""}</div><div class="tabs">${[["today","Today"],["mem","Members"],["rem","Reminders"+(dr.length?" ("+dr.length+")":"")],["rev","Payments"],["enq","Enquiries"],["set","Settings"]].filter(t=>role=="owner"||["today","mem","rem"].includes(t[0])).map(t=>`<button aria-pressed="${tab==t[0]}" data-a="tab" data-v="${t[0]}">${t[1]}</button>`).join("")}<button style="margin-left:auto" data-a="out">Log out</button></div>`;
+const srch=`<label for="sq">Search</label><input id="sq" placeholder="Name or phone" value="${esc(q)}">`,match=m=>!q||(m.name+m.phone).toLowerCase().includes(q.toLowerCase());
+if(tab=="today"){const ids=D.att[ad]||[],L2=D.members.filter(m=>m.active&&match(m));
+h+=`<div class="row2"><div><label for="ad">Date</label><input type="date" id="ad" value="${ad}" max="${T}"></div><div>${srch}</div></div><p><b>${ids.length}</b> member${ids.length==1?"":"s"} checked in on ${fd(ad)}.</p>`+(L2.length?`<div class="tw"><table>${L2.map(m=>{const s=st(m),on=ids.includes(m.id);return `<tr><td>${esc(m.name)}</td><td>${esc(m.plan||"")}</td><td><span class="tag ${s[1]}">${s[0]}</span></td><td><button class="btn sm${on?" ghost":""}" data-a="ci" data-v="${m.id}">${on?"Present ✓":"Check in"}</button> <a class="btn sm ghost" target="_blank" rel="noopener" href="${wl(m.phone,cmsg(m))}">💬 Remind</a></td></tr>`}).join("")}</table></div>`:`<div class="empty">No active members found. Add members in the Members tab.</div>`);
+const wk=[...Array(7)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()-i);return iso(d)});
+h+=`<p style="margin-top:18px"><b>Last 7 days:</b> ${wk.map(d=>fd(d).slice(0,6)+": "+(D.att[d]||[]).length).join(" · ")}</p>`}
+if(tab=="mem"){const L2=D.members.filter(match).filter(m=>flt=="all"||(flt=="act"?m.active&&dleft(m)>=0:flt=="off"?!m.active:flt=="exp"?m.active&&dleft(m)<0:m.active&&dleft(m)>=0&&dleft(m)<=7));
+h+=(payFor?pf():`<p><button class="btn" data-a="new">+ Add new member</button></p>`)+`<div class="row2"><div>${srch}</div><div><label for="fl">Show</label><select id="fl" data-a="flt">${[["all","All members"],["act","Active"],["soon","Expiring in 7 days"],["exp","Expired"],["off","Inactive"]].map(o=>`<option value="${o[0]}"${flt==o[0]?" selected":""}>${o[1]}</option>`).join("")}</select></div></div>`+(L2.length?`<p><button class="btn sm" data-a="x" data-v="mem">Download CSV</button></p><div class="tw"><table><tr><th>Name</th><th>Phone</th><th>Plan</th><th>Joined</th><th>Expires</th><th>Status</th><th>Actions</th></tr>${L2.map(m=>{const s=st(m);return `<tr><td>${esc(m.name)}</td><td><a href="tel:${esc(m.phone)}">${esc(m.phone)}</a></td><td>${esc(m.plan||"-")}</td><td>${m.joined?fd(m.joined):"-"}</td><td>${fd(m.end)}</td><td><span class="tag ${s[1]}">${s[0]}</span></td><td><button class="btn sm" data-a="pay" data-v="${m.id}">Record payment</button> <a class="btn sm ghost" target="_blank" rel="noopener" href="${wl(m.phone,cmsg(m))}">💬 Remind</a> <button class="btn sm ghost" data-a="tg" data-v="${m.id}">${m.active?"Set inactive":"Set active"}</button> ${role=="owner"?`<button class="btn sm red" data-a="dm" data-v="${m.id}" aria-label="Delete member">✕</button>`:""}</td></tr>`}).join("")}</table></div>`:`<div class="empty">No members here yet.</div>`)}
+if(tab=="rem")h+=`<p style="color:var(--mut)">Active members whose plan ends within 2 days. WhatsApp opens with the message ready and you press send. Inactive members are never listed.</p>`+(dr.length?`<p><a class="btn" target="_blank" rel="noopener" href="${wl(CFG.phone,omsg())}">Send today's list to my WhatsApp</a></p><div class="tw"><table>${dr.map(m=>{const k=m.id+m.end;return `<tr><td>${esc(m.name)}</td><td>${esc(m.plan)}</td><td>ends ${fd(m.end)}</td><td>${D.rem[k]?'<span class="tag ok">Sent</span>':'<span class="tag warn">Pending</span>'}</td><td><a class="btn sm" target="_blank" rel="noopener" data-rem="${k}" href="${wl(m.phone,cmsg(m))}">Remind client</a> <button class="btn sm ghost" data-a="pay" data-v="${m.id}">Renewed? Record payment</button></td></tr>`}).join("")}</table></div>`:`<div class="empty">No renewals due in the next 2 days.</div>`);
+if(tab=="rev"){const ms=[...Array(6)].map((_,i)=>{const d=new Date();d.setDate(1);d.setMonth(d.getMonth()-i);return iso(d).slice(0,7)}),tot=ms.map(k=>D.pay.filter(p=>p.date.startsWith(k)).reduce((s,p)=>s+p.amt,0)),mx=Math.max(...tot,1);
+h+=`<h3 style="margin-bottom:10px">Monthly collection</h3>`+ms.map((k,i)=>`<div style="display:grid;grid-template-columns:90px 1fr 100px;gap:10px;align-items:center;margin:6px 0"><span>${new Date(k+"-01T00:00:00").toLocaleDateString("en-IN",{month:"short",year:"numeric"})}</span><div class="meter" style="background:var(--line);margin:0"><i style="width:${tot[i]/mx*100}%;background:var(--ink)"></i></div><b>${inr(tot[i])}</b></div>`).join("")+`<h3 style="margin:20px 0 8px">Payment history</h3>`+(D.pay.length?`<p><button class="btn sm" data-a="x" data-v="pay">Download CSV</button></p><div class="tw"><table><tr><th>Date</th><th>Member</th><th>Plan</th><th>Amount</th><th>Mode</th><th></th></tr>${D.pay.slice(0,40).map(p=>`<tr><td>${fd(p.date)}</td><td>${esc(p.name)}</td><td>${esc(p.plan)} · ${p.mo}m</td><td>${inr(p.amt)}</td><td>${p.mode}</td><td><button class="btn sm red" data-a="dp" data-v="${p.id}" aria-label="Delete payment">✕</button></td></tr>`).join("")}</table></div>`:`<div class="empty">Payments you record appear here.</div>`)}
+if(tab=="enq")h+=D.enq.length?`<div class="tw"><table><tr><th>Date</th><th>Name</th><th>Phone</th><th>Interest</th><th>Status</th><th></th></tr>${D.enq.map(e=>`<tr><td>${fd(e.date.slice(0,10))}</td><td>${esc(e.name)}</td><td><a href="tel:${e.phone}">${e.phone}</a></td><td>${esc(e.plan)}</td><td><select data-a="es" data-v="${e.id}">${["New","Called","Joined","Not interested"].map(s=>`<option${s==e.st?" selected":""}>${s}</option>`).join("")}</select></td><td><a class="btn sm" target="_blank" rel="noopener" href="${wl(e.phone,"Hi "+e.name+", this is SS Fitness Center and Gym. Thanks for your enquiry!")}">WhatsApp</a> <button class="btn sm" data-a="mk" data-v="${e.id}">Make member</button> <button class="btn sm red" data-a="de" data-v="${e.id}" aria-label="Delete">✕</button></td></tr>`).join("")}</table></div>`:`<div class="empty">No enquiries yet. They arrive from the Join form on the website.</div>`;
+if(tab=="set")h+=`<h3>Plan prices (₹ total for each plan)</h3><div class="row2">${D.plans.map((p,i)=>`<div><label>${esc(p.n)}</label><input type="number" data-pi="${i}" value="${p.p}"></div>`).join("")}</div><p><button class="btn" data-a="sp">Save prices</button></p><label for="bt">Notice bar on website (empty to hide)</label><input id="bt" value="${esc(D.banner)}"><p><button class="btn" data-a="sb">Save notice</button></p><h3 style="margin-top:20px">Backup</h3><p style="color:var(--mut)">Data is stored in this browser. Download a backup regularly.</p><p><button class="btn sm" data-a="bk">Download backup</button> <label class="btn sm ghost" style="display:inline-block;margin:0;cursor:pointer">Restore backup<input type="file" id="rf" accept=".json" hidden></label></p>`;
+B.innerHTML=h}
+function login(){$("adminBody").innerHTML=`<form id="lf" style="max-width:320px"><label for="pin">Owner PIN</label><input id="pin" type="password" inputmode="numeric" autocomplete="off"><p id="lE" style="color:var(--bad)"></p><button class="btn">Open dashboard</button><p style="color:var(--mut);font-size:13px">Owner and staff each have their own PIN. The dashboard locks again when you close it.</p></form>`}
+function openAdmin(){$("admin").showModal();authed?adm():login()}
+const B0=$("adminBody");$("admin").addEventListener("close",()=>{authed=false});
+B0.onsubmit=e=>{e.preventDefault();const f=e.target.id,T=iso(new Date());
+if(f=="lf"){const pv=$("pin").value;if(pv===CFG.pin||pv===CFG.staff){authed=true;role=pv===CFG.pin?"owner":"staff";tab="today";adm();const n=due().length;if(n)toast(n+" renewal reminder"+(n>1?"s":"")+" due. Open the Reminders tab.")}else $("lE").textContent="Wrong PIN.";return}
+if(f=="pf"){const pl=D.plans[+$("pPl").value],mo=pl.mo,amt=+$("pAm").value;let m=payFor=="new"?null:D.members.find(x=>x.id==payFor);
+const isNew=!m;if(!m){const jd=$("pJd").value||T;const n=$("pN").value.trim(),p=$("pP").value.replace(/\D/g,"").slice(-10);if(n.length<2||p.length!=10){toast("Enter a name and a 10-digit mobile");return}m={id:Date.now(),name:n,phone:p,joined:jd,end:jd,active:true};D.members.unshift(m)}
+const b=ld(isNew?m.end:(m.end>T?m.end:T));b.setMonth(b.getMonth()+mo);m.end=iso(b);m.plan=pl.n;m.active=true;
+if(amt>0)D.pay.unshift({id:Date.now()+1,mid:m.id,name:m.name,plan:pl.n,mo,amt,mode:$("pMd").value,date:isNew?m.joined:T});
+payFor=null;pre={};save();adm();toast("Saved. "+m.name+" is active till "+fd(m.end))}};
+B0.onclick=e=>{const r=e.target.closest("[data-rem]");if(r){D.rem[r.dataset.rem]=1;save();setTimeout(adm,400);return}
+const t=e.target.closest("[data-a]");if(!t||t.tagName=="SELECT")return;const a=t.dataset.a,v=t.dataset.v;
+if(a=="tab"){tab=v;payFor=null;q=""}
+else if(a=="out"){authed=false;$("admin").close();return}
+else if(a=="ci"){const s=D.att[ad]=D.att[ad]||[],i=s.indexOf(+v);i<0?s.push(+v):s.splice(i,1);save()}
+else if(a=="new")payFor="new";
+else if(a=="pay"){payFor=+v;tab="mem";q=""}
+else if(a=="cancel"){payFor=null;pre={}}
+else if(a=="tg"){const m=D.members.find(x=>x.id==+v);m.active=!m.active;save();toast(m.name+" set "+(m.active?"active":"inactive"))}
+else if(a=="dm"){if(!confirm("Delete this member and their record?"))return;D.members=D.members.filter(x=>x.id!=+v);save()}
+else if(a=="dp"){if(!confirm("Delete this payment entry?"))return;D.pay=D.pay.filter(x=>x.id!=+v);save()}
+else if(a=="de"){if(!confirm("Delete this enquiry?"))return;D.enq=D.enq.filter(x=>x.id!=+v);save()}
+else if(a=="mk"){const n=D.enq.find(x=>x.id==+v);pre={name:n.name,phone:n.phone};n.st="Joined";save();tab="mem";payFor="new"}
+else if(a=="x")csv(v);
+else if(a=="sp"){B0.querySelectorAll("[data-pi]").forEach(i=>D.plans[+i.dataset.pi].p=Math.max(0,+i.value));save();renderPlans();toast("Prices updated")}
+else if(a=="sb"){D.banner=$("bt").value.trim();save();banner();toast("Notice saved")}
+else if(a=="bk")dl("ss-fitness-backup.json",JSON.stringify(D),"application/json");
+adm()};
+B0.onchange=e=>{const t=e.target;
+if(t.id=="ad"){ad=t.value||iso(new Date());adm()}
+else if(t.dataset.a=="flt"){flt=t.value;adm()}
+else if(t.dataset.a=="es"){D.enq.find(x=>x.id==+t.dataset.v).st=t.value;save()}
+else if(t.id=="pPl"){$("pAm").value=D.plans[+$("pPl").value].p}
+else if(t.id=="rf"){const f=t.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{D=JSON.parse(r.result);save();location.reload()}catch(x){toast("That file is not a valid backup")}};r.readAsText(f)}};
+B0.oninput=e=>{if(e.target.id=="sq"){q=e.target.value;adm();const s=$("sq");s.focus();s.setSelectionRange(q.length,q.length)}};
+
+// DAILY CHECK-IN
+let eq="",rm=null;
+function openEntry(){$("entry").showModal();ent()}
+function ent(){const T=iso(new Date()),P=D.att[T]||[],A=D.abs[T]||[],live=D.members.filter(m=>m.active),L2=live.filter(m=>!eq||m.name.toLowerCase().includes(eq.toLowerCase())).sort((a,b)=>a.name.localeCompare(b.name));
+$("entryBody").innerHTML=`<p style="margin:0 0 6px;color:var(--mut);font-weight:700">${fd(T)}</p><span class="pl"><b>${live.filter(m=>P.includes(m.id)).length}</b> Present</span><span class="pl"><b>${live.filter(m=>A.includes(m.id)).length}</b> Absent</span><span class="pl"><b>${live.filter(m=>!P.includes(m.id)&&!A.includes(m.id)).length}</b> Not marked</span><input id="eq" placeholder="${LG=="hi"?"अपना नाम खोजें":"Search your name"}" value="${esc(eq)}" autocomplete="off">`+(L2.length?L2.map(m=>{const d=dleft(m),p=P.includes(m.id),a=A.includes(m.id);return `<div class="erow"><div><b>${esc(m.name)}</b><span class="pn">${esc(m.plan||"")}</span><span class="tag ${d<0?"bad":d<=2?"warn":"ok"}">${d<0?"Expired":d<=2?d+"d left":"Active"}</span></div><div class="eb">${d<0?`<button class="btn sm ghost" data-r="${m.id}">Renew</button>`:""}<button class="btn sm${p?"":" ghost"}" data-p="${m.id}">${p?"Present ✓":"Present"}</button><button class="btn sm${a?" red":" ghost"}" data-x="${m.id}">${a?"Absent ✓":"Absent"}</button></div></div>`}).join(""):`<div class="empty">No active members yet. The owner adds members from the Owner dashboard.</div>`)}
+function setMark(id,k){const T=iso(new Date()),P=D.att[T]=D.att[T]||[],A=D.abs[T]=D.abs[T]||[],a=k=="p"?P:A,b=k=="p"?A:P,i=a.indexOf(id);i>-1?a.splice(i,1):a.push(id);const j=b.indexOf(id);if(i<0&&j>-1)b.splice(j,1);save();ent()}
+function setPresent(id){const T=iso(new Date()),P=D.att[T]=D.att[T]||[],A=D.abs[T]=D.abs[T]||[];if(!P.includes(id))P.push(id);const j=A.indexOf(id);if(j>-1)A.splice(j,1);save();ent()}
+function askRenew(m){rm=m;$("renewBody").innerHTML=`<p style="margin-top:0">Your plan has ended. Renew to keep training.</p><p><b>${esc(m.name)}</b> <span class="pn">${esc(m.plan||"")}</span> <span class="tag bad">Ended on ${fd(m.end)}</span></p><div class="rp">${D.plans.map((p,i)=>`<button class="btn sm ghost" data-rp="${i}">${esc(p.n)} · ${inr(p.p)}</button>`).join("")}</div><p style="margin-bottom:0"><button class="btn ghost" data-skip="1">Skip</button></p>`;$("renew").showModal()}
+$("entryBody").onclick=e=>{const b=e.target.closest("button");if(!b)return;const T=iso(new Date());
+if(b.dataset.p){const id=+b.dataset.p,m=D.members.find(x=>x.id==id);if(!(D.att[T]||[]).includes(id)&&dleft(m)<0)askRenew(m);else setMark(id,"p")}
+else if(b.dataset.x)setMark(+b.dataset.x,"a");
+else if(b.dataset.r)askRenew(D.members.find(x=>x.id==+b.dataset.r))};
+$("entryBody").oninput=e=>{if(e.target.id=="eq"){eq=e.target.value;ent();const i=$("eq");i.focus();i.setSelectionRange(eq.length,eq.length)}};
+$("renewBody").onclick=e=>{const b=e.target.closest("button");if(!b||!rm)return;
+if(b.dataset.rp!==undefined){const p=D.plans[+b.dataset.rp];window.open(wl(CFG.phone,"Hi, I am "+rm.name+". I want to renew my membership: "+p.n+" ("+inr(p.p)+")."),"_blank");setPresent(rm.id);$("renew").close();toast("Renewal request sent. Please pay at the desk.")}
+else if(b.dataset.skip){setPresent(rm.id);$("renew").close()}};
+
+function banner(){$("bar").hidden=!D.banner;$("barTxt").textContent=D.banner}
+$("menu").onclick=()=>{$("nav").classList.contains("open")?closeNav():openNav()};
+$("nav").onclick=e=>{if(/^(A|BUTTON)$/.test(e.target.tagName))closeNav()};
+$("thm").onclick=()=>setPal(curPal=="neon"?(lastPal||"sakura"):"neon");
+$("hrs").innerHTML=`Mon–Sat · 5–11 am and 5–10 pm<br>Sunday · closed`;
+const telHref="tel:+"+CFG.phone;
+["telL","hCall","nCall","mobCall"].forEach(i=>{if($(i))$(i).href=telHref});
+const wa="https://wa.me/"+CFG.phone+"?text="+encodeURIComponent("Hi SS Fitness Center and Gym, I want to know about membership and free trial.");
+["waL","waF","nWa","mobWa"].forEach(i=>{if($(i))$(i).href=wa});
+$("yr").textContent=new Date().getFullYear();
+
+banner();renderPlans();renderClasses();status();runCalc();setInterval(status,60000);
+
+// GALLERY WITH INTERACTIVE LIGHTBOX
+const PHOTOS=[
+  ["images/gym-1.jpg","Free weights area","🏋️"],
+  ["images/gym-2.jpg","Cardio floor","🏃"],
+  ["images/gym-3.jpg","Strength machines","💪"],
+  ["images/gym-4.jpg","Group & Ladies batch","🧘"],
+  ["images/gym-5.jpg","Personal coaching","⚡"]
+];
+$("gal").innerHTML=PHOTOS.map((p,i)=>`<figure data-gi="${i}" data-ico="${p[2]}"><img src="${p[0]}" alt="${p[1]}" loading="lazy" onerror="this.parentNode.classList.add('ph');this.remove()"><figcaption><span>${p[1]}</span><span>🔍</span></figcaption></figure>`).join("");
+$("gal").onclick=e=>{
+  const fig=e.target.closest("figure");if(!fig)return;
+  const img=fig.querySelector("img"),p=PHOTOS[+fig.dataset.gi];
+  if(!img){toast(p[1]+" — visit us to see the floor in person!");return}
+  $("lbCap").textContent=p[1];$("lbImg").src=img.src;$("lbImg").alt=p[1];$("lightbox").showModal();
+};
+
+// HINDI TRANSLATION DICTIONARY
+const HI={
+"Balawala · Sanganer":"बालावाला · सांगानेर","Plans":"प्लान","Free Trial":"फ्री ट्रायल","BMI & Diet":"BMI और डाइट","Gallery":"गैलरी","Exercise plan":"एक्सरसाइज़ प्लान",
+"Lift":"और","harder.":"भारी उठाओ।","Free weights, a full cardio floor and coaches who know your name. Find us on Diggi Malpura Road in Balawala, near Saras Dairy.":"फ्री वेट्स, पूरा कार्डियो फ्लोर और ऐसे कोच जो आपका नाम जानते हैं। दिग्गी मालपुरा रोड पर, बालावाला में, सरस डेयरी के पास।",
+"Book a free trial day":"फ्री ट्रायल बुक करें","See pricing":"प्लान देखें","📞 Call now":"📞 कॉल करें","Zero joining fee":"कोई जॉइनिंग फीस नहीं","Pay directly at desk or UPI":"सीधे काउंटर या UPI से भुगतान",
+"Ladies batch":"लेडीज़ बैच","9–11 AM with female trainer":"सुबह 9–11 महिला ट्रेनर के साथ","From ₹16/day":"सिर्फ़ ₹16/दिन से","On 12-month value plan":"12 महीने के वैल्यू प्लान पर",
+"⚡ Live floor & batches":"⚡ लाइव फ्लोर और बैच","Tap a batch to preview crowd & coach availability":"भीड़ और कोच देखने के लिए बैच चुनें",
+"Live Now":"अभी लाइव","Real-time status":"ताज़ा स्थिति","Morning Batch":"सुबह का बैच","Ladies Special":"लेडीज़ स्पेशल","Evening Batch":"शाम का बैच",
+"Estimated crowd":"अनुमानित भीड़","Best for":"किसके लिए बेस्ट","Coach on floor":"फ्लोर पर कोच","Reserve trial →":"ट्रायल बुक करें →",
+"Open now":"अभी खुला","Closed now":"अभी बंद","Mon–Sat · Sunday closed":"सोम–शनि · रविवार बंद",
+"Energetic crowd. Squat racks & treadmills move fast.":"ऊर्जावान भीड़। स्क्वाट रैक और ट्रेडमिल तेज़ी से चलते हैं।","Comfortable, uncrowded ladies-only hours.":"आरामदायक, कम भीड़ वाला लेडीज़ बैच।","Peak evening energy. Great vibe, share benches nicely.":"शाम की पीक एनर्जी। बढ़िया माहौल।",
+"Strength & Fat Loss":"स्ट्रेंथ और फैट लॉस","Yoga, Zumba & Toning":"योगा, ज़ुम्बा और टोनिंग","Hypertrophy & Cardio":"मसल गेन और कार्डियो","Strength & Cardio":"स्ट्रेंथ और कार्डियो","Female Trainer":"महिला ट्रेनर",
+"Morning · 5–9 AM":"सुबह · 5–9 बजे","Ladies · 9–11 AM":"लेडीज़ · 9–11 बजे","Evening · 5–10 PM":"शाम · 5–10 बजे",
+"Morning 5–9 AM":"सुबह 5–9 बजे","Ladies 9–11 AM":"लेडीज़ 9–11 बजे","Evening 5–10 PM":"शाम 5–10 बजे",
+"Pure Veg":"शुद्ध शाकाहारी","Eggetarian":"अंडाहारी","Non-Veg":"मांसाहारी",
+"Breakfast":"नाश्ता","Lunch":"दोपहर का भोजन","Evening":"शाम का स्नैक","Dinner":"रात का खाना",
+"Strength & Form":"स्ट्रेंथ और सही फॉर्म","Indian Diet Plans":"भारतीय डाइट प्लान","Beginner Friendly":"शुरुआती लोगों के लिए",
+"1 free trial day for first-time Balawala & Sanganer visitors":"बालावाला और सांगानेर के नए विज़िटर्स के लिए 1 दिन का फ्री ट्रायल","Pay via GPay, PhonePe, Paytm, UPI or Cash at the front desk":"काउंटर पर GPay, PhonePe, Paytm, UPI या कैश से भुगतान करें","Includes beginner workout split & coach form check":"शुरुआती वर्कआउट प्लान और कोच द्वारा फॉर्म चेक शामिल",
+"Please enter your name.":"कृपया अपना नाम लिखें।","Enter a 10-digit mobile number.":"10 अंकों का मोबाइल नंबर लिखें।",
+"Busy. Expect a short wait on benches.":"भीड़ ज़्यादा है। बेंच पर थोड़ा इंतज़ार हो सकता है।","Moderate. Good time to train.":"मध्यम भीड़। वर्कआउट का अच्छा समय।","Quiet. Plenty of space.":"शांत। खूब जगह है।","Closed on Sundays":"रविवार को बंद","Closed right now":"अभी बंद है",
+"Weekly exercise plan":"साप्ताहिक एक्सरसाइज़ प्लान","Tap any exercise to mark it done while you train, or use the built-in rest timer between sets.":"वर्कआउट करते समय पूरा होने पर टैप करें, या सेट के बीच रेस्ट टाइमर चलाएँ।",
+"Beginner":"शुरुआती","Intermediate":"मध्यम स्तर","⏱️ Rest timer":"⏱️ रेस्ट टाइमर","Stay sharp between heavy sets. Tap a preset to start.":"सेट के बीच आराम का समय ट्रैक करें।","Reset":"रीसेट",
+"Sunday is a rest day. Recover, eat well and sleep early.":"रविवार आराम का दिन है। रिकवर करें, अच्छा खाएँ और जल्दी सोएँ।",
+"Mon":"सोम","Tue":"मंगल","Wed":"बुध","Thu":"गुरु","Fri":"शुक्र","Sat":"शनि",
+"Chest and Triceps":"छाती और ट्राइसेप्स","Back and Biceps":"पीठ और बाइसेप्स","Legs":"टाँगें","Shoulders and Abs":"कंधे और एब्स","Cardio and Full Body":"कार्डियो और फुल बॉडी","Core and Stretch":"कोर और स्ट्रेच",
+"Warm-up walk":"वॉर्म-अप वॉक","Bench press":"बेंच प्रेस","Push-ups":"पुश-अप्स","Incline dumbbell press":"इनक्लाइन डम्बल प्रेस","Triceps pushdown":"ट्राइसेप्स पुशडाउन","Cool-down stretch":"कूल-डाउन स्ट्रेच","Lat pulldown":"लैट पुलडाउन","Seated row":"सीटेड रो","Back extension":"बैक एक्सटेंशन","Dumbbell curl":"डम्बल कर्ल","Squats":"स्क्वाट्स","Leg press":"लेग प्रेस","Lunges":"लंजेस","Calf raises":"काफ रेज़","Shoulder press":"शोल्डर प्रेस","Lateral raise":"लैटरल रेज़","Plank":"प्लैंक","Crunches":"क्रंचेस","Treadmill":"ट्रेडमिल","Cycling":"साइकिलिंग","Burpees":"बर्पीज़","Skipping":"स्किपिंग","Mountain climbers":"माउंटेन क्लाइंबर्स","Leg raises":"लेग रेज़","Full body stretching":"फुल बॉडी स्ट्रेचिंग",
+"Your coach":"आपके कोच","Friendly, local and easy to talk to. Form correction and diet advice included.":"मिलनसार, स्थानीय और बात करने में आसान। सही फॉर्म और डाइट गाइड शामिल।",
+"Fitness and diet coach":"फिटनेस और डाइट कोच","Guides every member on exercises, form and Indian home-food diet plans. Ask for help any time you train.":"हर सदस्य को एक्सरसाइज़, सही तरीका और भारतीय घरेलू डाइट में गाइड करते हैं।",
+"Inside the gym":"जिम के अंदर","A real look at our floor, equipment and classes. Tap any card to preview.":"हमारे फ्लोर, मशीनों और क्लासेस की असली झलक।",
+"BMI, calories & Indian diet guide":"BMI, कैलोरी और भारतीय डाइट गाइड","Enter your details in cm or ft/in and pick Veg, Egg or Non-Veg to get a practical daily plan.":"सेमी या फुट/इंच में जानकारी भरें और शाकाहारी/अंडा/मांसाहारी चुनकर रोज़ की डाइट देखें।",
+"Age":"उम्र","Gender":"लिंग","Male":"पुरुष","Female":"महिला","Height":"ऊँचाई","Weight (kg)":"वज़न (किग्रा)","Activity":"गतिविधि",
+"Desk job, little exercise":"डेस्क जॉब, कम एक्सरसाइज़","Train 1–3 days a week":"हफ्ते में 1–3 दिन वर्कआउट","Train 4–5 days a week":"हफ्ते में 4–5 दिन वर्कआउट","Train daily":"रोज़ वर्कआउट",
+"Goal":"लक्ष्य","Lose fat":"फैट कम करना","Stay fit":"फिट रहना","Build muscle":"मसल बनाना","Diet preference":"डाइट पसंद",
+"🥗 Pure Veg":"🥗 शुद्ध शाकाहारी","🥚 Eggetarian":"🥚 अंडाहारी","🍗 Non-Veg":"🍗 मांसाहारी","Calculate my plan":"मेरा प्लान निकालें",
+"Your BMI":"आपका BMI","Daily target":"रोज़ का लक्ष्य","Underweight":"कम वज़न","Healthy range":"सामान्य रेंज","Overweight":"ज़्यादा वज़न","Obese range":"मोटापे की रेंज",
+"Send stats to Coach Satish →":"कोच सतीश को भेजें →",
+"Join or book a free trial":"जॉइन करें या फ्री ट्रायल बुक करें","Pick your goal and timing. Your enquiry opens in WhatsApp so it reaches us instantly—nothing is charged online.":"अपना लक्ष्य और समय चुनें। आपकी पूछताछ WhatsApp में खुलेगी—ऑनलाइन कोई चार्ज नहीं।",
+"Full name":"पूरा नाम","Mobile number":"मोबाइल नंबर","Interested in":"किसमें रुचि है","Your goal":"आपका लक्ष्य","Preferred timing":"पसंदीदा समय","Message (optional)":"संदेश (वैकल्पिक)",
+"Send enquiry on WhatsApp →":"WhatsApp पर पूछताछ भेजें →","Free trial":"फ्री ट्रायल","Fat loss":"फैट लॉस","Muscle gain":"मसल गेन",
+"Good to know":"ज़रूरी बातें","Membership plans":"मेंबरशिप प्लान","No joining-fee tricks. Pick a plan, pay at the front desk or by UPI, and start the same day.":"कोई छिपी जॉइनिंग फीस नहीं। प्लान चुनें, काउंटर पर या UPI से भुगतान करें और उसी दिन शुरू करें।",
+"Monthly":"मासिक","3 Months":"3 महीने","6 Months":"6 महीने","12 Months":"12 महीने","Pay month by month":"महीने-दर-महीने भुगतान",
+"Full gym floor access":"पूरा जिम फ्लोर एक्सेस","Cardio zone and free lockers":"कार्डियो ज़ोन और फ्री लॉकर","Weekly exercise plan (Mon–Sat)":"साप्ताहिक एक्सरसाइज़ प्लान (सोम–शनि)","Free diet chart":"फ्री डाइट चार्ट","Free body check-up":"फ्री बॉडी चेक-अप",
+"Accepted at desk:":"काउंटर पर स्वीकार्य:","Zero hidden registration charges":"कोई छिपा रजिस्ट्रेशन चार्ज नहीं",
+"Get directions":"रास्ता देखें","Hours":"समय","Reach us":"संपर्क करें","Call us":"कॉल करें","Chat on WhatsApp":"WhatsApp पर चैट",
+"Daily check-in":"रोज़ की उपस्थिति","Present":"उपस्थित","Present ✓":"उपस्थित ✓","Absent":"अनुपस्थित","Absent ✓":"अनुपस्थित ✓","Not marked":"अंकित नहीं",
+"Renew":"रिन्यू करें","Skip":"छोड़ें","Plan expired":"प्लान समाप्त","Expired":"समाप्त","Active":"चालू","Owner login":"ओनर लॉगिन","☰ Menu":"☰ मेनू"
+};
+const hm=s=>s.replace("tomorrow","कल").replace("Monday","सोमवार").replace(/(\d+) (am|pm)/,(_,n,p)=>(p=="am"?"सुबह ":"शाम ")+n+" बजे");
+const RX=[
+  [/^Just (₹[\d,]+) a month$/,"सिर्फ़ $1 प्रति माह"],[/^Just ₹(\d+)\/day$/,"सिर्फ़ ₹$1/दिन"],[/^You save (₹[\d,]+)$/,"आप बचाएँ $1"],
+  [/^(\d+) min$/,"$1 मिनट"],[/^(\d+ × \d+) sec$/,"$1 सेकंड"],[/^(\d+ × \d+) each leg$/,"$1 प्रति पैर"],
+  [/^(\d+)\/(\d+) done$/,"$1/$2 पूरा"],
+  [/^Open now · closes (.+)$/,(_,a)=>"अभी खुला है · "+hm(a).replace(/ बजे$/,"")+" बजे बंद"],
+  [/^Closed · opens (.+)$/,(_,a)=>"बंद है · "+hm(a)+" खुलेगा"],
+  [/^Choose (.+)$/,(_,a)=>(HI[a]||a)+" चुनें"],
+  [/^Sample (.+) Indian meal guide$/,"$1 भारतीय डाइट गाइड"],
+  [/^(\d+)d left$/,"$1 दिन बाकी"],[/^Ended on (.+)$/,"$1 को समाप्त"]
+];
+let LG=L("cf_lang","en");
+const hi=s=>{const t=s.trim();if(HI[t])return HI[t];for(const r of RX)if(r[0].test(t))return t.replace(r[0],r[1]);return null};
+function tr(){
+  const w=document.createTreeWalker(document.body,4);let n;
+  while(n=w.nextNode()){
+    const p=n.parentElement;if(!p||/SCRIPT|STYLE/.test(p.tagName)||p.closest("#admin"))continue;
+    if(n._o===undefined){if(!n.nodeValue.trim())continue;n._o=n.nodeValue}
+    if(LG=="hi"){const h=hi(n._o);if(h)n.nodeValue=n._o.match(/^\s*/)[0]+h+n._o.match(/\s*$/)[0]}
+    else if(n.nodeValue!==n._o)n.nodeValue=n._o;
+  }
+  document.documentElement.lang=LG;$("lang").textContent=LG=="hi"?"EN":"हिं";
+  $("fP").placeholder=LG=="hi"?"10 अंक":"10 digits";
+  $("fM").placeholder=LG=="hi"?"कोई सवाल या पसंदीदा दिन…":"Any injury, diet question or preferred day…";
+}
+$("lang").onclick=()=>{LG=LG=="hi"?"en":"hi";W("cf_lang",LG);tr()};
+let busy=0;new MutationObserver(()=>{if(LG=="hi"&&!busy){busy=1;requestAnimationFrame(()=>{busy=0;tr()})}}).observe(document.body,{childList:true,subtree:true});
+
+// COLOUR THEMES
+let curPal="sakura",lastPal="";
+const PAL={sakura:["#ff5545","Coral"],neon:["#151428","Midnight"],ocean:["#0f9d8a","Lagoon"],sunset:["#c026a3","Plum"],mint:["#288a48","Forest"]};
+function setPal(p){if(!PAL[p])p="sakura";if(curPal!="neon")lastPal=curPal;curPal=p;document.documentElement.dataset.pal=p;W("cf_pal",p);$("swatches").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.p==p))}
+$("swatches").innerHTML=Object.keys(PAL).map(k=>`<button data-p="${k}" title="${PAL[k][1]}" aria-label="${PAL[k][1]} theme" style="background:${PAL[k][0]}"></button>`).join("");
+$("swatches").onclick=e=>{const b=e.target.closest("button");if(b){setPal(b.dataset.p);$("swatches").hidden=true}};
+$("pal").onclick=e=>{e.stopPropagation();$("swatches").hidden=!$("swatches").hidden};
+document.addEventListener("click",e=>{if(!e.target.closest("#swatches"))$("swatches").hidden=true});
+
+// MENU DRAWER + SCROLL PROGRESS + ACTIVE NAV
+function openNav(){$("nav").classList.add("open");$("scrim").classList.add("on");$("menu").setAttribute("aria-expanded","true")}
+function closeNav(){$("nav").classList.remove("open");$("scrim").classList.remove("on");$("menu").setAttribute("aria-expanded","false")}
+$("scrim").onclick=closeNav;document.addEventListener("keydown",e=>{if(e.key=="Escape")closeNav()});
+document.querySelectorAll("dialog").forEach(d=>d.addEventListener("click",e=>{if(e.target===d)d.close()}));
+window.addEventListener("scroll",()=>{
+  const h=document.documentElement.scrollHeight-innerHeight;
+  $("prog").style.width=(h>0?(scrollY/h)*100:0)+"%";
+},{passive:true});
+
+if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion:reduce)").matches){
+  const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.08});
+  document.querySelectorAll("main .card,main h2,.q,.floor-card").forEach(el=>{el.classList.add("rv");io.observe(el)});
+}
+
+setPal(L("cf_pal","sakura"));tr();
+</script>
+</body>
+</html>
